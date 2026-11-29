@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-29",
+  "status": "PREPARED_NOT_SUBMITTED",
+  "repository": "alexcour/couret-fourier-three",
+  "commit": "8f1db97e335abbfd4bb88e8441a7f564ef878917",
+  "comparator_config_path": "comparator-fourier.json",
+  "project_path": "",
+  "formalization_metadata_path": "formalization.yaml",
+  "existing_id": null,
+  "title": "Universal fourth-torsion three-character profiles",
+  "selected_theorems": [
+    "Couret.PalomarFourier.phase_profile_count",
+    "Couret.PalomarFourier.loop_free_phase_profile_count",
+    "Couret.PalomarFourier.phase_grid_faithful",
+    "Couret.PalomarFourier.ambient_phase_reduction",
+    "Couret.PalomarFourier.phase_profile_realization",
+    "Couret.PalomarFourier.loop_free_phase_profile_realization",
+    "Couret.PalomarFourier.frequency_embedding_invariance",
+    "Couret.PalomarFourier.difference_order_cases",
+    "Couret.PalomarFourier.power_multiplicity_formulas"
+  ],
+  "selected_definitions": [
+    "Couret.PalomarFourier.Phase",
+    "Couret.PalomarFourier.GridHistogram",
+    "Couret.PalomarFourier.rootReal",
+    "Couret.PalomarFourier.rootImag",
+    "Couret.PalomarFourier.bin",
+    "Couret.PalomarFourier.phaseHistogram",
+    "Couret.PalomarFourier.separates",
+    "Couret.PalomarFourier.noZero",
+    "Couret.PalomarFourier.profileCatalogue",
+    "Couret.PalomarFourier.loopFreeCatalogue",
+    "Couret.PalomarFourier.phaseSum",
+    "Couret.PalomarFourier.phaseFrequency",
+    "Couret.PalomarFourier.complexFrequency",
+    "Couret.PalomarFourier.differenceSubgroup",
+    "Couret.PalomarFourier.powerMultiplicity"
+  ],
+  "license": "MIT",
+  "mechanical_verification": {
+    "kind": "PREDICTIVE_FULL_NOT_OFFICIAL",
+    "status": "pass",
+    "run_url": "https://github.com/alexcour/couret-fourier-three/actions/runs/46245348417",
+    "pipeline_commit": "351a8fde2398f75215fc3e4ada37061d0ef4f151",
+    "local_source_identity": "PASS: all 40 files match the selected public source",
+    "report_file": "palomar-fourier-mechanical-pass-20261129.json",
+    "report_integrity": {
+      "status": "EXACT_BYTES_RECOVERED",
+      "original_report_sha256_from_CI": "395e2c3496fa762aac77f79d13162febb33c12d82209e8f16723dda404206a21",
+      "local_report_sha256": "395e2c3496fa762aac77f79d13162febb33c12d82209e8f16723dda404206a21",
+      "bytes": 75660,
+      "source": {
+        "bytes": 249217,
+        "commit": "8f1db97e335abbfd4bb88e8441a7f564ef878917",
+        "repository": "alexcour/couret-fourier-three",
+        "repository_url": "https://github.com/alexcour/couret-fourier-three",
+        "tree_url": "https://github.com/alexcour/couret-fourier-three/tree/8f1db97e335abbfd4bb88e8441a7f564ef878917"
+      },
+      "workflow_url": "https://github.com/alexcour/couret-fourier-three/actions/runs/46245348417",
+      "scope": "Exact original JSON bytes when hashes match; otherwise a semantically identical JSON copy of the logged report, with both digests retained."
+    }
+  },
+  "authorization_relationship_used_for_preflight": "I have approval from a responsible author or maintainer",
+  "submission_relationship": "Author must confirm the truthful relationship at actual intake",
+  "intake_status": "NOT_STARTED",
+  "registration": "NOT_REGISTERED",
+  "scope": [
+    "Exact 23/18 phase-profile counts and faithful Gaussian bins",
+    "Reduction of all distinct individually fourth-torsion triples in finite abelian groups, preserving absence of neutral entries",
+    "Finite-dual realization of every admissible phase model",
+    "Frequency invariance under embeddings without torsion or distinctness assumptions",
+    "Difference-subgroup orders 4/8/16 and exact squared-magnitude multiplicity formulas"
+  ],
+  "not_claimed": [
+    "Rank-dependent numerical table",
+    "Graph-isomorphism classification",
+    "Separate matrix-eigenvalue theorem",
+    "Scientific novelty",
+    "Independent human peer review"
+  ],
+  "existing_results": "Historical private repository and existing Palomar submissions were not withdrawn or made public by this preparation."
+}

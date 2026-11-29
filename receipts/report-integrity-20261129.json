@@ -1,0 +1,15 @@
+{
+  "status": "EXACT_BYTES_RECOVERED",
+  "original_report_sha256_from_CI": "395e2c3496fa762aac77f79d13162febb33c12d82209e8f16723dda404206a21",
+  "local_report_sha256": "395e2c3496fa762aac77f79d13162febb33c12d82209e8f16723dda404206a21",
+  "bytes": 75660,
+  "source": {
+    "bytes": 249217,
+    "commit": "8f1db97e335abbfd4bb88e8441a7f564ef878917",
+    "repository": "alexcour/couret-fourier-three",
+    "repository_url": "https://github.com/alexcour/couret-fourier-three",
+    "tree_url": "https://github.com/alexcour/couret-fourier-three/tree/8f1db97e335abbfd4bb88e8441a7f564ef878917"
+  },
+  "workflow_url": "https://github.com/alexcour/couret-fourier-three/actions/runs/46245348417",
+  "scope": "Exact original JSON bytes when hashes match; otherwise a semantically identical JSON copy of the logged report, with both digests retained."
+}

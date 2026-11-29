@@ -1,0 +1,306 @@
+{
+  "status": "STATIC_SOURCE_AUDIT_PASS_NOT_MECHANICAL_VERIFICATION",
+  "files": [
+    {
+      "path": ".github/workflows/verify.yml",
+      "bytes": 1402,
+      "git_blob": "49890afc5e617166dc0ff4aee71e0295bd3775ac",
+      "sha256": "5dbaca989db6c1a73d7cc6f6a5609290a5e920ade41303a34129f839c8e823f4"
+    },
+    {
+      "path": "AmbientCatalogue.lean",
+      "bytes": 10485,
+      "git_blob": "6b2aefe9f3e0be9c42b60e11884dd780af48d36b",
+      "sha256": "c09352d8f4deb1d7896014482df9b1caa6b44ec8228156e11e84744156319a93",
+      "lines": 207
+    },
+    {
+      "path": "Challenge.lean",
+      "bytes": 5940,
+      "git_blob": "5dc6a44a628f626aedd078050934d2c98a635b3a",
+      "sha256": "5962d61ff03d3e37c5488d55f11184be026ee6f863dd0364c64fa1f61f723b59",
+      "lines": 120
+    },
+    {
+      "path": "CharacterTransport.lean",
+      "bytes": 9859,
+      "git_blob": "795e716486e723b3e3ffde8a6d2f240f044956ff",
+      "sha256": "0a632404d2ea8adeca666bd584d68221b134cff76fe51f3587154c08cbe402f9",
+      "lines": 212
+    },
+    {
+      "path": "comparator-fourier.json",
+      "bytes": 1330,
+      "git_blob": "a529759043ca2167829b347f89d6e4d58d9fa795",
+      "sha256": "832a37fe4ba2e295dc5d14fe1e30a0b0e97461afc6b6596b6627a6aeb07c4ea9"
+    },
+    {
+      "path": "formalization.yaml",
+      "bytes": 8848,
+      "git_blob": "eed37f8a35a7118ce38a68f7bd17dd74b3e53bd7",
+      "sha256": "85d60324b0bec25bd41a5597f994c230bf4d2a198d1ba4afcb5bc526ec51c264"
+    },
+    {
+      "path": "Generalisation.lean",
+      "bytes": 4680,
+      "git_blob": "4cd67577c6ebe089d99fccf349a00ebe0bdfe1df",
+      "sha256": "a6109f65cff40b0c273b187e09b835c1ca43de91990ee4704013e69edac9dbdc",
+      "lines": 115
+    },
+    {
+      "path": "lake-manifest.json",
+      "bytes": 3529,
+      "git_blob": "66f9ce1d2a25d0bbbe80c4100e1b03ef9ec6d2f5",
+      "sha256": "c4f25fb62b272f4aa25dc49608910eea8cb1bb7f3e22f1a0a237fd21f4b74cb4"
+    },
+    {
+      "path": "lakefile.toml",
+      "bytes": 1474,
+      "git_blob": "0590bf132f5b44647a2e4da1a3b8324d2ef15f03",
+      "sha256": "aea2b6b43224fbf1d5402bc8584022e00393df48a6957da53c2ca343611fa51d"
+    },
+    {
+      "path": "lean-toolchain",
+      "bytes": 29,
+      "git_blob": "acc704ffe6eefbbe8ec09452a276202748aac923",
+      "sha256": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1073,
+      "git_blob": "0dc31ddcc94c20beefc12eed22846ed3a401f2b9",
+      "sha256": "ddaf33007324bcb08bbb5d755dcd4ecf635bd4e1eb12b00a1c6c7ab94ac86e88"
+    },
+    {
+      "path": "Multiplicity.lean",
+      "bytes": 7084,
+      "git_blob": "c1622d0685db13e5d80eea0b94eace3c7ade7ed8",
+      "sha256": "08acad118a7c5740bc7723122500473388ddd7257bb24294f94bd7af54ae1cc1",
+      "lines": 168
+    },
+    {
+      "path": "OrderEight.lean",
+      "bytes": 7530,
+      "git_blob": "cbe4ca58a8056cbbfdfc4accee146b732235d8e9",
+      "sha256": "12069c1cebd9119e362a51ed4df3da876c10abb37e9f25250f6d872f90917538",
+      "lines": 154
+    },
+    {
+      "path": "OrderFour.lean",
+      "bytes": 15780,
+      "git_blob": "ec8548428745574aaa2848cfc23de75b8379fcb6",
+      "sha256": "af09c4488f453a2f34540563a92287ec034289dc89fd9afab8f45c2189fad305",
+      "lines": 351
+    },
+    {
+      "path": "OrderSixteen.lean",
+      "bytes": 9029,
+      "git_blob": "e5683c79de2e06f69ef5d46de2d19e8a752e5bda",
+      "sha256": "5b8b239dbe45efaba9ff93239a8991695faee4e43a55291a41104f216270b3ab",
+      "lines": 212
+    },
+    {
+      "path": "PhaseCatalogue.lean",
+      "bytes": 4524,
+      "git_blob": "826ba3d549db423e9fd7aff5d9649ca1d12c1507",
+      "sha256": "1ba2a7b3f5e0fce20cc546382fa877e1332638d909f984572b3bc2204ecd6397",
+      "lines": 104
+    },
+    {
+      "path": "PhaseCoordinates.lean",
+      "bytes": 5145,
+      "git_blob": "a9581e1c196d6a252268b65ca16fb3e08489c3c5",
+      "sha256": "4a1c2a1a7272e098918833c493dd75f4524837aa61724578a128eaa0ead1499e",
+      "lines": 138
+    },
+    {
+      "path": "PhaseCounting.lean",
+      "bytes": 3752,
+      "git_blob": "8a970d97324ede97fc220992d87174236e64988c",
+      "sha256": "6ce019882d4f254613c8779f4d8599ed8de85660df4694db57a6d44c2bb0826e",
+      "lines": 97
+    },
+    {
+      "path": "PhaseHistogramCertificate.lean",
+      "bytes": 15436,
+      "git_blob": "9977128914caa07206e3132a792307b2da72b63f",
+      "sha256": "4a80a7a55b0bc6b58b573a442d76666023a481b07e20902d440d316542fb285e",
+      "lines": 243
+    },
+    {
+      "path": "PhaseMaskJoinBlock00.lean",
+      "bytes": 1905,
+      "git_blob": "22ee092b257a8b1d2bfbca258e48c4b40144d5cb",
+      "sha256": "3c09e29ddb375d322dd8657ae5742e8ba27c7a9c5096af8e3ca2bd67e113210c",
+      "lines": 29
+    },
+    {
+      "path": "PhaseMaskJoinBlock01.lean",
+      "bytes": 1925,
+      "git_blob": "ee9911223507a21ca3af97e2d9f56357a9a5d9e1",
+      "sha256": "829d2658bc38253d4d5138ceb874cadb5f501294ce84e9b98e9b236c0d226e52",
+      "lines": 29
+    },
+    {
+      "path": "PhaseMaskJoinBlock02.lean",
+      "bytes": 1925,
+      "git_blob": "0cc6990526b516cf5c8609881ef3d25c2b69f5c9",
+      "sha256": "cacb4e006c829bbce228aa541f0cc3d65a5eb5af4b12e5fa037324b2573b984f",
+      "lines": 29
+    },
+    {
+      "path": "PhaseMaskJoinBlock03.lean",
+      "bytes": 1925,
+      "git_blob": "186fe22e3107e4c3baf25a7589c5aa68733559cf",
+      "sha256": "b39b165e339c941962d760300f03e4edf4c4f1753c25d5f520a2b9fb5a471228",
+      "lines": 29
+    },
+    {
+      "path": "PhaseMaskJoinBlock04.lean",
+      "bytes": 1925,
+      "git_blob": "5db22a38066007e265f2eabfc032af345d5f643d",
+      "sha256": "01084c5fd12a7e1773a5552a8d9fa0e46e83204b207a07be632e02deb4ac5b4d",
+      "lines": 29
+    },
+    {
+      "path": "PhaseMaskJoinBlock05.lean",
+      "bytes": 1925,
+      "git_blob": "39546010db62960d55b9e56e8be699d3524efafa",
+      "sha256": "e516786927a7859db2b2748a5d52dac4ee3eec4b532d0fb18dbcd98e4f95ea4b",
+      "lines": 29
+    },
+    {
+      "path": "PhaseMaskJoinBlock06.lean",
+      "bytes": 1949,
+      "git_blob": "7231b62022aea1b747954f7cd6dcdde6e0650856",
+      "sha256": "1e74f825d5140064179f6ca17f7c5c72b3318f181fb59199ffcb797b6c816c98",
+      "lines": 29
+    },
+    {
+      "path": "PhaseMaskJoinBlock07.lean",
+      "bytes": 1957,
+      "git_blob": "69e7727a411d7b526999c3f4cdb533d9685c2873",
+      "sha256": "209cf70fcd53274d37dbdd3dbc5d568b276dada68cbfd930aeae966a8c6182d5",
+      "lines": 29
+    },
+    {
+      "path": "PhaseMaskJoinBlock08.lean",
+      "bytes": 292,
+      "git_blob": "b703ee53a46a2c53a8c7de0b81c6af518224fc25",
+      "sha256": "ac466ee145e39654972658e88da9343aa54d939715898ec239c9a7356d8ac490",
+      "lines": 14
+    },
+    {
+      "path": "PhaseMaskJoinChecks.lean",
+      "bytes": 5019,
+      "git_blob": "44fbf1b389d52690b3c90ba1d63e9920afc3d422",
+      "sha256": "9041ca6dd7211e509e26e2e93742258d885f369ccfd3343d355517c3a1c059e1",
+      "lines": 155
+    },
+    {
+      "path": "PhaseMaskJoinData.lean",
+      "bytes": 38869,
+      "git_blob": "8af94efe8dc63e84b33e183bb38dde83caa697de",
+      "sha256": "1dcece20b19949a9e40f4a0200a6e8134545c50d0a48e4ba4bdfa304bd0eabb0",
+      "lines": 158
+    },
+    {
+      "path": "PhaseMaskSaturation.lean",
+      "bytes": 2909,
+      "git_blob": "567869a80dcca8e7325ce8ee59dc294f4e239807",
+      "sha256": "ba6170b1a7707099dd80b3f30c015c04e8204384ad9a627a72ad9c67c7fe4c45",
+      "lines": 69
+    },
+    {
+      "path": "PhaseMaskSubgroups.lean",
+      "bytes": 17571,
+      "git_blob": "f172f5e7accd016d1a71cf5512a270fa28c04d69",
+      "sha256": "b9e9ded5f4f001016c4761cec4350a1359ed8d45b8bf72475e8a7371b1b913bd",
+      "lines": 321
+    },
+    {
+      "path": "PhaseRealization.lean",
+      "bytes": 7730,
+      "git_blob": "be027d9fe6a6596622bd304b8b6ef0be9a7fd825",
+      "sha256": "c2086e8686c4e0e8a74bc6c5c7838ab4e8202927de6c77f0398f92c07aca138e",
+      "lines": 180
+    },
+    {
+      "path": "PhaseReduction.lean",
+      "bytes": 4957,
+      "git_blob": "60d7291356dbeb14774e48a0d31c1b4b9c6a9140",
+      "sha256": "0096e4cb5d8439b8e0df0fc37f3c87a32513b9d719461f8d252ea9c7302ae1cd",
+      "lines": 126
+    },
+    {
+      "path": "README.md",
+      "bytes": 3936,
+      "git_blob": "04b2c1fd6b86edcec56fca4b70bacd972153e99a",
+      "sha256": "ff9625633be4335755bf7c79b240646597acb7054dc9a2034d64d4bf5b7d9559"
+    },
+    {
+      "path": "Solution.lean",
+      "bytes": 9640,
+      "git_blob": "6a4b727fd4d762fb33acd9a441342b407d5f0260",
+      "sha256": "a9fd23bf664ee5cd9dd511f5e225d7e72fd9b2e2a76fd2ffcb19212834707cdc",
+      "lines": 182
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "bytes": 10308,
+      "git_blob": "67e6ad2253f7d15eb49366e182e46da0f5667c8f",
+      "sha256": "a107279da67fc62b3cbfadbe4c74cd4293f1a6b2b68d3d30a6e876d1138affdb"
+    },
+    {
+      "path": "Structure.lean",
+      "bytes": 5717,
+      "git_blob": "ed1ea22acd6cefb64390bb596dec0a227edcd451",
+      "sha256": "7beef0963a384ad77998b472698d0229c2bda42157f45859efbe14339f776a73",
+      "lines": 140
+    },
+    {
+      "path": "SubgroupSaturation.lean",
+      "bytes": 1724,
+      "git_blob": "35a62da043d05e706d53172429a5263c54a922a6",
+      "sha256": "49c0ea0f0b34c60d350f8e839dd0194346d0230c63f05d2da4dd943101512c35",
+      "lines": 47
+    },
+    {
+      "path": "SupportCounting.lean",
+      "bytes": 8180,
+      "git_blob": "217171988b8d351511992c062feb64aa7e8bf054",
+      "sha256": "0b68e72b5e813bea9f2833caf699934f2300c9a2991b454241acec5942f7a834",
+      "lines": 222
+    }
+  ],
+  "lean_files": 31,
+  "challenge_lines": 120,
+  "selected_theorems": [
+    "Couret.PalomarFourier.phase_profile_count",
+    "Couret.PalomarFourier.loop_free_phase_profile_count",
+    "Couret.PalomarFourier.phase_grid_faithful",
+    "Couret.PalomarFourier.ambient_phase_reduction",
+    "Couret.PalomarFourier.phase_profile_realization",
+    "Couret.PalomarFourier.loop_free_phase_profile_realization",
+    "Couret.PalomarFourier.frequency_embedding_invariance",
+    "Couret.PalomarFourier.difference_order_cases",
+    "Couret.PalomarFourier.power_multiplicity_formulas"
+  ],
+  "selected_definitions": [
+    "Couret.PalomarFourier.Phase",
+    "Couret.PalomarFourier.GridHistogram",
+    "Couret.PalomarFourier.rootReal",
+    "Couret.PalomarFourier.rootImag",
+    "Couret.PalomarFourier.bin",
+    "Couret.PalomarFourier.phaseHistogram",
+    "Couret.PalomarFourier.separates",
+    "Couret.PalomarFourier.noZero",
+    "Couret.PalomarFourier.profileCatalogue",
+    "Couret.PalomarFourier.loopFreeCatalogue",
+    "Couret.PalomarFourier.phaseSum",
+    "Couret.PalomarFourier.phaseFrequency",
+    "Couret.PalomarFourier.complexFrequency",
+    "Couret.PalomarFourier.differenceSubgroup",
+    "Couret.PalomarFourier.powerMultiplicity"
+  ]
+}
