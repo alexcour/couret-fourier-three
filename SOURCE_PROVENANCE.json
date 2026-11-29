@@ -1,0 +1,154 @@
+{
+  "source_commit": "3ccde1cdc8bd4ccefb2f00b543f2ad15e1cb3d70",
+  "verified_legacy_proof_commit": "719e1a4c1f51137142abdcfeaf4fdec7e1935c80",
+  "proof_modules": [
+    {
+      "path": "AmbientCatalogue.lean",
+      "prior_git_blob": "8f7ed2a787c829dfc32c9dabdff92bc297dc1bf4",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "CharacterTransport.lean",
+      "prior_git_blob": "8fabcd2d45288708dc1b4c985dda66c6c56a3654",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "Generalisation.lean",
+      "prior_git_blob": "f227b4f8de2a017cde18a3d1885c62d3e873401f",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "Multiplicity.lean",
+      "prior_git_blob": "beece01ffd2e8586c31ceeab9061f848e132398d",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "OrderEight.lean",
+      "prior_git_blob": "0506981658da2a782f8ab0fc1973ee2a20a0a613",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "OrderFour.lean",
+      "prior_git_blob": "a2a091cc0274bde6c1bc76a3762f24d5346a0eab",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "OrderSixteen.lean",
+      "prior_git_blob": "e54c66d1da469d2f470b5bebf0e07b170292dbf3",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseCatalogue.lean",
+      "prior_git_blob": "46aa82692ed8a4ddb58e8f1a01c333fcf2312320",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseCoordinates.lean",
+      "prior_git_blob": "03608296087bdf1cc0b47a54aa822fc07142cf90",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseCounting.lean",
+      "prior_git_blob": "e956ebf0336c430aec3320f4d2031811781e3356",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseHistogramCertificate.lean",
+      "prior_git_blob": "3f90a5004afcace569807e885a66d702207ba8fd",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskJoinBlock00.lean",
+      "prior_git_blob": "8e1db047f852a768755ca624e15a992973e2913e",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskJoinBlock01.lean",
+      "prior_git_blob": "3513f3a308e57c672b77c58b4770dbc7d362ccb1",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskJoinBlock02.lean",
+      "prior_git_blob": "178eadc7de9538c0942716b4d03724b1aab77119",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskJoinBlock03.lean",
+      "prior_git_blob": "db202bc4aa1567dbb77edf5683d2902289fc5926",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskJoinBlock04.lean",
+      "prior_git_blob": "95c4e05c8c3748ec90e18d7fdcec4d76ff8f32ea",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskJoinBlock05.lean",
+      "prior_git_blob": "f70346a6c448e7a4386867bed43fa41211f7a1c5",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskJoinBlock06.lean",
+      "prior_git_blob": "b24b60fd4117dad4a65574955ea7d0f0ed999306",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskJoinBlock07.lean",
+      "prior_git_blob": "3633ea85f3a6320a8749986c2bbdb52cb72397bf",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskJoinBlock08.lean",
+      "prior_git_blob": "47442fc5370df4255e4d9945fcf99b7e4b08622e",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskJoinChecks.lean",
+      "prior_git_blob": "dd5e6be2d4a3208767b41f58c9ab749080b6dd66",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskJoinData.lean",
+      "prior_git_blob": "ffbaf7c497687b8486d60c2ee526ad9c93beb3bc",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskSaturation.lean",
+      "prior_git_blob": "d675e790994891abbdf2a210d24a0c3915d770c7",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseMaskSubgroups.lean",
+      "prior_git_blob": "7c0327d338a1f3a34af9d176b28ab478a8947d46",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseRealization.lean",
+      "prior_git_blob": "3993da83a2d48c38b6bc7bd0305e3d4a551360b4",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "PhaseReduction.lean",
+      "prior_git_blob": "2445efa894bc850cba16a05c44167934f871a3f0",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "Structure.lean",
+      "prior_git_blob": "0dc15d63ca6835a11db0ce2675d30a5822dd7496",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "SubgroupSaturation.lean",
+      "prior_git_blob": "0c278d3fba643ad42da4b24724f1905235445ec8",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    },
+    {
+      "path": "SupportCounting.lean",
+      "prior_git_blob": "b3222070162298f0ff89556016c04a9c8cbb0003",
+      "adaptation": "module header, public imports and exposed public section; cyclicOrderedPair_props made public in OrderFour because a public definition references it; mathematical proof text and statements retained"
+    }
+  ],
+  "challenge_independent_imports": "Lean/Mathlib only",
+  "new_interface_proofs": "Ambient phase-frequency reduction, dual-coordinate realization and faithful grid bridge must pass this new build",
+  "verification": "PENDING_MODULE_MIGRATION_AND_COMPARATOR"
+}

@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Couret.PalomarFourier.phase_profile_count",
+    "Couret.PalomarFourier.loop_free_phase_profile_count",
+    "Couret.PalomarFourier.same_sum_iff_bin",
+    "Couret.PalomarFourier.ambient_phase_reduction",
+    "Couret.PalomarFourier.phase_profile_realization",
+    "Couret.PalomarFourier.loop_free_phase_profile_realization",
+    "Couret.PalomarFourier.frequency_embedding_invariance",
+    "Couret.PalomarFourier.difference_order_cases",
+    "Couret.PalomarFourier.power_multiplicity_formulas"
+  ],
+  "definition_names": [
+    "Couret.PalomarFourier.Phase",
+    "Couret.PalomarFourier.GridHistogram",
+    "Couret.PalomarFourier.rootReal",
+    "Couret.PalomarFourier.rootImag",
+    "Couret.PalomarFourier.bin",
+    "Couret.PalomarFourier.phaseHistogram",
+    "Couret.PalomarFourier.separates",
+    "Couret.PalomarFourier.noZero",
+    "Couret.PalomarFourier.profileCatalogue",
+    "Couret.PalomarFourier.loopFreeCatalogue",
+    "Couret.PalomarFourier.phaseSum",
+    "Couret.PalomarFourier.phaseFrequency",
+    "Couret.PalomarFourier.complexFrequency",
+    "Couret.PalomarFourier.differenceSubgroup",
+    "Couret.PalomarFourier.powerMultiplicity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

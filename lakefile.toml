@@ -1,0 +1,101 @@
+name = "CouretFourierThree"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[lean_lib]]
+name = "Generalisation"
+
+[[lean_lib]]
+name = "Multiplicity"
+
+[[lean_lib]]
+name = "Structure"
+
+[[lean_lib]]
+name = "SupportCounting"
+
+[[lean_lib]]
+name = "OrderSixteen"
+
+[[lean_lib]]
+name = "OrderFour"
+
+[[lean_lib]]
+name = "OrderEight"
+
+[[lean_lib]]
+name = "PhaseReduction"
+
+[[lean_lib]]
+name = "PhaseCounting"
+
+[[lean_lib]]
+name = "PhaseCoordinates"
+
+[[lean_lib]]
+name = "SubgroupSaturation"
+
+[[lean_lib]]
+name = "PhaseMaskSubgroups"
+
+[[lean_lib]]
+name = "PhaseMaskSaturation"
+
+[[lean_lib]]
+name = "PhaseHistogramCertificate"
+
+[[lean_lib]]
+name = "PhaseMaskJoinData"
+
+[[lean_lib]]
+name = "PhaseMaskJoinBlock00"
+
+[[lean_lib]]
+name = "PhaseMaskJoinBlock01"
+
+[[lean_lib]]
+name = "PhaseMaskJoinBlock02"
+
+[[lean_lib]]
+name = "PhaseMaskJoinBlock03"
+
+[[lean_lib]]
+name = "PhaseMaskJoinBlock04"
+
+[[lean_lib]]
+name = "PhaseMaskJoinBlock05"
+
+[[lean_lib]]
+name = "PhaseMaskJoinBlock06"
+
+[[lean_lib]]
+name = "PhaseMaskJoinBlock07"
+
+[[lean_lib]]
+name = "PhaseMaskJoinBlock08"
+
+[[lean_lib]]
+name = "PhaseMaskJoinChecks"
+
+[[lean_lib]]
+name = "PhaseCatalogue"
+
+[[lean_lib]]
+name = "AmbientCatalogue"
+
+[[lean_lib]]
+name = "PhaseRealization"
+
+[[lean_lib]]
+name = "CharacterTransport"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

@@ -1,0 +1,150 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Universal fourth-torsion three-character profiles",
+    "description": "For sums of three character values in finite abelian groups, separating subgroups of C4^3 give exactly 23 normalized complex profiles, or 18 when neutral entries are excluded. A faithful Gaussian grid, general phase reduction, explicit finite-dual realizations and transport under embeddings identify the scope across ambient groups. For distinct triples with fourth-torsion differences, the difference subgroup has order 4, 8 or 16 and the squared-magnitude multiplicities at 1, 5 and 9 are N/2+N/d, N/2-2N/d and N/d. Frequencies are normalized, not complex values. Rank tables, adjacency-matrix diagonalization, graph-isomorphism classification and scientific novelty are not asserted.",
+    "authors": [
+      "Alexandre Couret"
+    ],
+    "license": "MIT",
+    "responsible_maintainers": [
+      "Alexandre Couret"
+    ]
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.GR"
+    ],
+    "msc2020": [
+      "05C25",
+      "20K01",
+      "43A40",
+      "68V15"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Couret finite Fourier-three proof development, verified research snapshot",
+      "authors": [
+        "Alexandre Couret"
+      ],
+      "id": "urn:couret:fourier-three:719e1a4c1f51137142abdcfeaf4fdec7e1935c80",
+      "type": "formalization",
+      "relationship": "adapts",
+      "license": "MIT",
+      "author_endorsement": "participated",
+      "note": "The earlier research archive is now private. All 29 substantive proof modules needed here are included in this public repository, with prior source-blob identities in SOURCE_PROVENANCE.json. Module/public adaptations do not claim new scientific originality. No external private repository is required to build or audit this candidate."
+    },
+    {
+      "title": "Mathlib finite abelian Pontryagin duality and character orthogonality",
+      "id": "https://github.com/leanprover-community/mathlib4/blob/065356127b1dc0016f66b7283ce0ce2c4055aa55/Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean",
+      "type": "formalization",
+      "relationship": "background",
+      "license": "Apache-2.0",
+      "author_endorsement": "n/a",
+      "note": "Classical character separation, finite duality and orthogonality are library tools; they are not claimed as new mathematics."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "urn:couret:fourier-three:719e1a4c1f51137142abdcfeaf4fdec7e1935c80",
+      "relationship": "adapts",
+      "note": "Author research archive, identified by its immutable proof commit. The 110 principal research declarations passed Lean there; the full required source is included here. No private history, unrelated branch or private Palomar review is copied. Module migration and the independent Comparator interface require a fresh check."
+    }
+  ],
+  "status": {
+    "scope": "Nine compared theorems. Exact 23/18 intrinsic phase-profile counts; faithful Gaussian encoding; reduction and finite-dual realization; embedding invariance; difference orders and squared-magnitude formulas. The loop-free realization excludes the group neutral element, not a zero complex eigenvalue. The rank-dependent 13/22/23 and 9/17/18 tables remain unformalized. No separate graph adjacency-eigenvalue bridge or graph-isomorphism classification is selected.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": []
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT-6"
+        ],
+        "framework": "ChatGPT Codex",
+        "tool_setup": "AI-assisted Lean proof development; simp, norm_num, omega, nlinarith, algebraic counting and kernel-checked decide certificates. No native_decide proof is used. Public module adaptation and independent Challenge/Solution packaging use a pinned Lean/Mathlib toolchain and Palomar full mechanical preflight.",
+        "cost": {
+          "wall_time": "not tracked",
+          "spend_usd": "subscription-based",
+          "hardware": "GitHub-hosted CI; no local Lean dependency installation"
+        },
+        "prompting_notes": "Alexandre requested continuation of the formal proof campaign and preparation/publication of the verified general results on Palomar. Open rank and originality obligations must remain explicit."
+      }
+    ],
+    "spend_usd": "not tracked",
+    "notes": "Alexandre Couret authorizes these adaptations under MIT. No independent human mathematical review is claimed. AI tooling and kernel checks do not establish novelty or editorial eligibility."
+  },
+  "fidelity": {
+    "divergences": "Module/public/expose annotations are added to the prior proof text. The auxiliary cyclicOrderedPair_props lemma is made public because an exposed definition references it. New short interface proofs express phase reduction and dual realizations using exact rational complex-value frequencies, preserving the no-neutral condition explicitly. Challenge imports only pinned Mathlib. Mathematical scopes and torsion hypotheses are stated per theorem."
+  },
+  "review": {
+    "status": "self-assessed; fresh compilation and Comparator required for this adapted snapshot",
+    "reviewers": [],
+    "notes": "Prior research Lean runs passed, but they are not the Palomar verification of this snapshot. Originality is not audited and no independent human peer review is available. The earlier fixed-case G30 review is not copied or published here."
+  },
+  "alignment": {
+    "namespace": "Couret.PalomarFourier",
+    "statements": [
+      {
+        "source": "Included verified Couret.FourierThree modules, with finite catalogue / character reduction / duality / multiplicity lemmas as detailed in README.md",
+        "lean": "Couret.PalomarFourier.phase_profile_count",
+        "module": "Solution",
+        "status": "adapted; fresh Comparator check required"
+      },
+      {
+        "source": "Included verified Couret.FourierThree modules, with finite catalogue / character reduction / duality / multiplicity lemmas as detailed in README.md",
+        "lean": "Couret.PalomarFourier.loop_free_phase_profile_count",
+        "module": "Solution",
+        "status": "adapted; fresh Comparator check required"
+      },
+      {
+        "source": "Included verified Couret.FourierThree modules, with finite catalogue / character reduction / duality / multiplicity lemmas as detailed in README.md",
+        "lean": "Couret.PalomarFourier.same_sum_iff_bin",
+        "module": "Solution",
+        "status": "adapted; fresh Comparator check required"
+      },
+      {
+        "source": "Included verified Couret.FourierThree modules, with finite catalogue / character reduction / duality / multiplicity lemmas as detailed in README.md",
+        "lean": "Couret.PalomarFourier.ambient_phase_reduction",
+        "module": "Solution",
+        "status": "adapted; fresh Comparator check required"
+      },
+      {
+        "source": "Included verified Couret.FourierThree modules, with finite catalogue / character reduction / duality / multiplicity lemmas as detailed in README.md",
+        "lean": "Couret.PalomarFourier.phase_profile_realization",
+        "module": "Solution",
+        "status": "adapted; fresh Comparator check required"
+      },
+      {
+        "source": "Included verified Couret.FourierThree modules, with finite catalogue / character reduction / duality / multiplicity lemmas as detailed in README.md",
+        "lean": "Couret.PalomarFourier.loop_free_phase_profile_realization",
+        "module": "Solution",
+        "status": "adapted; fresh Comparator check required"
+      },
+      {
+        "source": "Included verified Couret.FourierThree modules, with finite catalogue / character reduction / duality / multiplicity lemmas as detailed in README.md",
+        "lean": "Couret.PalomarFourier.frequency_embedding_invariance",
+        "module": "Solution",
+        "status": "adapted; fresh Comparator check required"
+      },
+      {
+        "source": "Included verified Couret.FourierThree modules, with finite catalogue / character reduction / duality / multiplicity lemmas as detailed in README.md",
+        "lean": "Couret.PalomarFourier.difference_order_cases",
+        "module": "Solution",
+        "status": "adapted; fresh Comparator check required"
+      },
+      {
+        "source": "Included verified Couret.FourierThree modules, with finite catalogue / character reduction / duality / multiplicity lemmas as detailed in README.md",
+        "lean": "Couret.PalomarFourier.power_multiplicity_formulas",
+        "module": "Solution",
+        "status": "adapted; fresh Comparator check required"
+      }
+    ]
+  },
+  "acknowledgements": "Mathlib contributors and the Lean ecosystem. Third-party licenses are preserved; the new Couret adaptations are MIT."
+}
