@@ -21,7 +21,7 @@ Palomar has accepted its significance or that the result is novel.
 
 1. phase_profile_count: 23 normalized profiles on separating subgroups of C4^3.
 2. loop_free_phase_profile_count: 18 when every coordinate is nontrivial.
-3. same_sum_iff_bin: the real-major 49-bin grid faithfully distinguishes sums.
+3. phase_grid_faithful: every sum lies in the real-major 49-bin grid, which faithfully distinguishes complex values.
 4. ambient_phase_reduction: every distinct triple individually killed by four
    in any finite abelian G reduces to a separating phase subgroup, with exact
    frequencies at every complex value. No global exponent hypothesis on G.

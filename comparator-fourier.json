@@ -4,7 +4,7 @@
   "theorem_names": [
     "Couret.PalomarFourier.phase_profile_count",
     "Couret.PalomarFourier.loop_free_phase_profile_count",
-    "Couret.PalomarFourier.same_sum_iff_bin",
+    "Couret.PalomarFourier.phase_grid_faithful",
     "Couret.PalomarFourier.ambient_phase_reduction",
     "Couret.PalomarFourier.phase_profile_realization",
     "Couret.PalomarFourier.loop_free_phase_profile_realization",

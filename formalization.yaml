@@ -104,7 +104,7 @@
       },
       {
         "source": "Included verified Couret.FourierThree modules, with finite catalogue / character reduction / duality / multiplicity lemmas as detailed in README.md",
-        "lean": "Couret.PalomarFourier.same_sum_iff_bin",
+        "lean": "Couret.PalomarFourier.phase_grid_faithful",
         "module": "Solution",
         "status": "adapted; fresh Comparator check required"
       },

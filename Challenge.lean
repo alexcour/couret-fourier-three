@@ -64,8 +64,9 @@ theorem phase_profile_count : Nat.card profileCatalogue = 23 := by
 theorem loop_free_phase_profile_count : Nat.card loopFreeCatalogue = 18 := by
   sorry
 
-/-- The integer grid loses no distinctions between complex sums. -/
-theorem same_sum_iff_bin (p q : Phase) : phaseSum p = phaseSum q ↔ bin p = bin q := by
+/-- All sums lie in the 49-bin grid, which loses no distinctions between complex values. -/
+theorem phase_grid_faithful (p q : Phase) :
+    bin p < 49 ∧ bin q < 49 ∧ (phaseSum p = phaseSum q ↔ bin p = bin q) := by
   sorry
 
 /-- Every distinct fourth-torsion triple in any finite abelian group has a separating phase model.

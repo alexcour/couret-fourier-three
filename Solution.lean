@@ -86,8 +86,11 @@ theorem phase_profile_count : Nat.card profileCatalogue = 23 := by
 theorem loop_free_phase_profile_count : Nat.card loopFreeCatalogue = 18 := by
   exact Couret.FourierThree.allLoopFreePhaseSubgroupHistogramSet_count
 
-/-- The integer grid loses no distinctions between complex sums. -/
-theorem same_sum_iff_bin (p q : Phase) : phaseSum p = phaseSum q ↔ bin p = bin q := by
+/-- All sums lie in the 49-bin grid, which loses no distinctions between complex values. -/
+theorem phase_grid_faithful (p q : Phase) :
+    bin p < 49 ∧ bin q < 49 ∧ (phaseSum p = phaseSum q ↔ bin p = bin q) := by
+  refine ⟨Couret.FourierThree.gaussianPhaseBin_lt p,
+    Couret.FourierThree.gaussianPhaseBin_lt q, ?_⟩
   simp only [phaseSum, Couret.FourierThree.discretePhase_complex_sum]
   exact (Couret.FourierThree.gaussian_complex_eq_iff
     (Couret.FourierThree.phaseGaussianValue p) (Couret.FourierThree.phaseGaussianValue q)).trans
@@ -118,7 +121,7 @@ theorem ambient_phase_reduction (s : Fin 3 → G)
   simp_rw [he] at h
   have hc : Nat.card (AddChar G ℂ) = Fintype.card G := by
     simp [Nat.card_eq_fintype_card, AddChar.card_eq]
-  simpa only [hc] using h
+  simpa only [hc, complexFrequency] using h
 
 /-- Every separating phase subgroup is realized by a distinct fourth-torsion triple
 on its finite character dual. This does not claim realization in every fixed group. -/
@@ -169,7 +172,7 @@ theorem power_multiplicity_formulas (a b c : G) (hab : a ≠ b) (hac : a ≠ c) 
 
 #print axioms phase_profile_count
 #print axioms loop_free_phase_profile_count
-#print axioms same_sum_iff_bin
+#print axioms phase_grid_faithful
 #print axioms ambient_phase_reduction
 #print axioms phase_profile_realization
 #print axioms loop_free_phase_profile_realization
