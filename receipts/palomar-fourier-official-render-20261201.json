@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-01",
+  "repository": "alexcour/couret-fourier-three",
+  "commit": "8f1db97e335abbfd4bb88e8441a7f564ef878917",
+  "comparator_config_path": "comparator-fourier.json",
+  "workflow_run": 46676816562,
+  "workflow_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46676816562",
+  "render_job": 142746972078,
+  "status": "SUCCESS",
+  "request_id": "81fbfdc407ca417cb91c6aec1c08afef",
+  "completed_at_utc_from_log": "2026-12-01T15:20:49Z",
+  "source_identity_evidence": "Public job log explicitly records SOURCE_REPOSITORY, SOURCE_COMMIT and COMPARATOR_CONFIG_PATH matching the submitted candidate",
+  "report_gate": "Exit success iff report.json status equals pass",
+  "artifact": {
+    "id": 15503541959,
+    "bytes_reported": 60657,
+    "zip_sha256_reported": "108012de92502296c6bb081dc82e18b6f5fd3896984e839484dad41bf16c32a1",
+    "hash_status": "Reported by CI; artifact bytes not downloaded locally"
+  },
+  "editorial_review": "NOT_YET_OBSERVED",
+  "registration": "NOT_REGISTERED"
+}

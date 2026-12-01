@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-01",
+  "repository": "alexcour/couret-fourier-three",
+  "commit": "8f1db97e335abbfd4bb88e8441a7f564ef878917",
+  "comparator_config_path": "comparator-fourier.json",
+  "submitted_at_utc": "2026-12-01T14:45:00Z",
+  "status": "OFFICIAL_VERIFICATION_JOB_SUCCESS",
+  "workflow_run": 46670983031,
+  "workflow_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46670983031",
+  "verify_job": 142725936397,
+  "completed_at_utc_from_log": "2026-12-01T15:12:16Z",
+  "pipeline_commit": "351a8fde2398f75215fc3e4ada37061d0ef4f151",
+  "mode": "full",
+  "request_id": "rmwfvnmc1hzw",
+  "relationship_recorded_by_author": "I am a responsible author or maintainer",
+  "mechanical_report_artifact": {
+    "id": 15503525767,
+    "name": "mechanical-report-rmwfvnmc1hzw",
+    "bytes_reported": 9865,
+    "sha256_reported": "0ed24d63a9471f79bd1690c92933301522cf7610848261ba112e9e6bff0b7f98",
+    "hash_scope": "GitHub uploaded ZIP artifact, not the inner JSON; bytes not downloaded locally"
+  },
+  "evidence": "GitHub jobs readback reports verify completed success; execute/finalize/upload/gate all succeeded in decoded log",
+  "palomar_status_confirmed": "Verification passed. Waiting for the automated review.",
+  "palomar_verification_success_at_utc": "2026-12-01T15:13:01Z",
+  "editorial_review": "AWAITING_CHALLENGE_RENDER_CHECK",
+  "render_requested_at_utc": "2026-12-01T15:14:50Z",
+  "render_workflow_pending_at_utc": "2026-12-01T15:15:05Z",
+  "registration": "NOT_REGISTERED"
+}

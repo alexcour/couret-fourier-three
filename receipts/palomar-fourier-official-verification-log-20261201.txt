@@ -1,0 +1,1169 @@
+﻿2026-12-01T14:45:29.2847091Z Current runner version: '2.338.2'
+2026-12-01T14:45:29.2853960Z Runner name: 'nsc-runner-ba540afkc9gd2'
+2026-12-01T14:45:29.2855049Z Runner group name: 'Default'
+2026-12-01T14:45:29.2856744Z Machine name: 'ba540afkc9gd2'
+2026-12-01T14:45:29.2875942Z ##[group]Namespace Runner Details
+2026-12-01T14:45:29.2877043Z ID: ba540afkc9gd2
+2026-12-01T14:45:29.2877975Z Operating System: Linux
+2026-12-01T14:45:29.2878809Z Machine Type: 16x32
+2026-12-01T14:45:29.2879877Z Architecture: amd64
+2026-12-01T14:45:29.2880919Z Instance URL: https://cloud.namespace.so/bldmc22i0iuae/instance/ba540afkc9gd2
+2026-12-01T14:45:29.2881978Z Container Registry: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:29.2883035Z ##[endgroup]
+2026-12-01T14:45:29.2884607Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T14:45:29.2886691Z Contents: read
+2026-12-01T14:45:29.2887599Z Metadata: read
+2026-12-01T14:45:29.2888756Z ##[endgroup]
+2026-12-01T14:45:29.2890787Z Secret source: Actions
+2026-12-01T14:45:29.2892135Z Cache mode: write
+2026-12-01T14:45:29.2893597Z Prepare workflow directory
+2026-12-01T14:45:29.3314482Z Prepare all required actions
+2026-12-01T14:45:29.3348861Z Getting action download info
+2026-12-01T14:45:29.7066316Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-01T14:45:30.0154578Z Download action repository 'actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97' (SHA:5fda3b95a4ea91299a34e894583c3862153e4b97)
+2026-12-01T14:45:30.3848750Z Download action repository 'ruby/setup-ruby@95ef2b042f9d7a56d8268cba8559e2842e2ad01b' (SHA:95ef2b042f9d7a56d8268cba8559e2842e2ad01b)
+2026-12-01T14:45:30.6560839Z Download action repository 'jlumbroso/free-disk-space@54081f138730dfa15788a46383842cd2f914a1be' (SHA:54081f138730dfa15788a46383842cd2f914a1be)
+2026-12-01T14:45:30.8159840Z Download action repository 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a' (SHA:043fb46d1a93c77aae656e7c1c64a875d1fc6a0a)
+2026-12-01T14:45:31.2947157Z Complete job name: verify
+2026-12-01T14:45:31.3383606Z A job started hook has been configured by the self-hosted runner administrator
+2026-12-01T14:45:31.3488097Z ##[group]Run '/opt/namespace/mounted_prejob.sh'
+2026-12-01T14:45:31.3496273Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-01T14:45:31.3497145Z env:
+2026-12-01T14:45:31.3497703Z   NAMESPACE_RUNNER_JOB_ID: 142725936397
+2026-12-01T14:45:31.3498227Z ##[endgroup]
+2026-12-01T14:45:31.3973555Z ##[group]Run echo "PALOMAR_JOB_STARTED_AT=$(date +%s)" >> "$GITHUB_ENV"
+2026-12-01T14:45:31.3974408Z [36;1mecho "PALOMAR_JOB_STARTED_AT=$(date +%s)" >> "$GITHUB_ENV"[0m
+2026-12-01T14:45:31.3984853Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:45:31.3985612Z env:
+2026-12-01T14:45:31.3986224Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:31.3986975Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:31.3987592Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:31.3988121Z ##[endgroup]
+2026-12-01T14:45:31.4069368Z ##[group]Run if [[ ! "$PIPELINE_COMMIT" =~ ^[0-9a-f]{40}$ ]]; then
+2026-12-01T14:45:31.4070187Z [36;1mif [[ ! "$PIPELINE_COMMIT" =~ ^[0-9a-f]{40}$ ]]; then[0m
+2026-12-01T14:45:31.4070917Z [36;1m  echo "pipeline_commit must be a full lowercase commit SHA" >&2[0m
+2026-12-01T14:45:31.4071555Z [36;1m  exit 1[0m
+2026-12-01T14:45:31.4071948Z [36;1mfi[0m
+2026-12-01T14:45:31.4076882Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:45:31.4077336Z env:
+2026-12-01T14:45:31.4077725Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:31.4078235Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:31.4078903Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:31.4079529Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:45:31.4080114Z   PIPELINE_COMMIT: 351a8fde2398f75215fc3e4ada37061d0ef4f151
+2026-12-01T14:45:31.4080684Z ##[endgroup]
+2026-12-01T14:45:31.4271112Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-01T14:45:31.4271851Z with:
+2026-12-01T14:45:31.4272316Z   repository: PalomarRegistry/PalomarSubmission
+2026-12-01T14:45:31.4273102Z   ref: 351a8fde2398f75215fc3e4ada37061d0ef4f151
+2026-12-01T14:45:31.4273642Z   path: pipeline
+2026-12-01T14:45:31.4274209Z   persist-credentials: false
+2026-12-01T14:45:31.4278006Z   token: ***
+2026-12-01T14:45:31.4278389Z   ssh-strict: true
+2026-12-01T14:45:31.4278787Z   ssh-user: git
+2026-12-01T14:45:31.4279246Z   clean: true
+2026-12-01T14:45:31.4279779Z   sparse-checkout-cone-mode: true
+2026-12-01T14:45:31.4280283Z   fetch-depth: 1
+2026-12-01T14:45:31.4280695Z   fetch-tags: false
+2026-12-01T14:45:31.4281118Z   show-progress: true
+2026-12-01T14:45:31.4281538Z   lfs: false
+2026-12-01T14:45:31.4281935Z   submodules: false
+2026-12-01T14:45:31.4282364Z   set-safe-directory: true
+2026-12-01T14:45:31.4282854Z   allow-unsafe-pr-checkout: false
+2026-12-01T14:45:31.4283367Z env:
+2026-12-01T14:45:31.4283805Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:31.4284314Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:31.4284893Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:31.4285478Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:45:31.4285968Z ##[endgroup]
+2026-12-01T14:45:31.6115989Z Syncing repository: PalomarRegistry/PalomarSubmission
+2026-12-01T14:45:31.6117315Z ##[group]Getting Git version info
+2026-12-01T14:45:31.6118034Z Working directory is '/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline'
+2026-12-01T14:45:31.6119034Z [command]/usr/bin/git version
+2026-12-01T14:45:31.6162561Z git version 2.55.0
+2026-12-01T14:45:31.6183990Z ##[endgroup]
+2026-12-01T14:45:31.6190290Z Temporarily overriding HOME='/home/runner/work/_temp/7e1f3945-e337-4c4d-ae9f-da7b52258a13' before making global git config changes
+2026-12-01T14:45:31.6191500Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T14:45:31.6194260Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/PalomarSubmission/PalomarSubmission/pipeline
+2026-12-01T14:45:31.6217895Z ##[group]Determining repository object format
+2026-12-01T14:45:31.6218834Z ##[endgroup]
+2026-12-01T14:45:31.6219556Z ##[group]Initializing the repository
+2026-12-01T14:45:31.6221666Z [command]/usr/bin/git init /home/runner/work/PalomarSubmission/PalomarSubmission/pipeline
+2026-12-01T14:45:31.6267711Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-01T14:45:31.6268622Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-01T14:45:31.6269439Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-01T14:45:31.6270077Z hint: call:
+2026-12-01T14:45:31.6270419Z hint:
+2026-12-01T14:45:31.6270877Z hint: 	git config --global init.defaultBranch <name>
+2026-12-01T14:45:31.6271399Z hint:
+2026-12-01T14:45:31.6271903Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-01T14:45:31.6272702Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-01T14:45:31.6273324Z hint:
+2026-12-01T14:45:31.6273682Z hint: 	git branch -m <name>
+2026-12-01T14:45:31.6274329Z hint:
+2026-12-01T14:45:31.6274962Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-01T14:45:31.6275985Z Initialized empty Git repository in /home/runner/work/PalomarSubmission/PalomarSubmission/pipeline/.git/
+2026-12-01T14:45:31.6277581Z [command]/usr/bin/git remote add origin https://github.com/PalomarRegistry/PalomarSubmission
+2026-12-01T14:45:31.6297371Z ##[endgroup]
+2026-12-01T14:45:31.6298036Z ##[group]Disabling automatic garbage collection
+2026-12-01T14:45:31.6299097Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-01T14:45:31.6317585Z ##[endgroup]
+2026-12-01T14:45:31.6318210Z ##[group]Setting up auth
+2026-12-01T14:45:31.6318670Z Removing SSH command configuration
+2026-12-01T14:45:31.6321480Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:45:31.6336298Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:45:31.6525896Z Removing HTTP extra header
+2026-12-01T14:45:31.6529079Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:45:31.6546131Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T14:45:31.6681649Z Removing includeIf entries pointing to credentials config files
+2026-12-01T14:45:31.6684449Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T14:45:31.6702072Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T14:45:31.6837505Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-4a58a4ae-689c-4f86-9cf0-82c7583751d9.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-01T14:45:31.6856732Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline/.git.path /home/runner/work/_temp/git-credentials-4a58a4ae-689c-4f86-9cf0-82c7583751d9.config
+2026-12-01T14:45:31.6872660Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-4a58a4ae-689c-4f86-9cf0-82c7583751d9.config
+2026-12-01T14:45:31.6893346Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/pipeline/.git.path /github/runner_temp/git-credentials-4a58a4ae-689c-4f86-9cf0-82c7583751d9.config
+2026-12-01T14:45:31.6913914Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/pipeline/.git/worktrees/*.path /github/runner_temp/git-credentials-4a58a4ae-689c-4f86-9cf0-82c7583751d9.config
+2026-12-01T14:45:31.6934087Z ##[endgroup]
+2026-12-01T14:45:31.6934753Z ##[group]Fetching the repository
+2026-12-01T14:45:31.6941063Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 351a8fde2398f75215fc3e4ada37061d0ef4f151
+2026-12-01T14:45:32.1152891Z From https://github.com/PalomarRegistry/PalomarSubmission
+2026-12-01T14:45:32.1153255Z  * branch            351a8fde2398f75215fc3e4ada37061d0ef4f151 -> FETCH_HEAD
+2026-12-01T14:45:32.1159765Z [command]/usr/bin/git rev-parse --verify --quiet 351a8fde2398f75215fc3e4ada37061d0ef4f151^{object}
+2026-12-01T14:45:32.1176206Z 351a8fde2398f75215fc3e4ada37061d0ef4f151
+2026-12-01T14:45:32.1178923Z ##[endgroup]
+2026-12-01T14:45:32.1179180Z ##[group]Determining the checkout info
+2026-12-01T14:45:32.1179693Z ##[endgroup]
+2026-12-01T14:45:32.1182997Z [command]/usr/bin/git sparse-checkout disable
+2026-12-01T14:45:32.1214758Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-01T14:45:32.1235230Z ##[group]Checking out the ref
+2026-12-01T14:45:32.1240713Z [command]/usr/bin/git checkout --progress --force 351a8fde2398f75215fc3e4ada37061d0ef4f151
+2026-12-01T14:45:32.1501131Z Note: switching to '351a8fde2398f75215fc3e4ada37061d0ef4f151'.
+2026-12-01T14:45:32.1501319Z 
+2026-12-01T14:45:32.1501438Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-01T14:45:32.1501692Z changes and commit them, and you can discard any commits you make in this
+2026-12-01T14:45:32.1501971Z state without impacting any branches by switching back to a branch.
+2026-12-01T14:45:32.1502119Z 
+2026-12-01T14:45:32.1502221Z If you want to create a new branch to retain commits you create, you may
+2026-12-01T14:45:32.1502459Z do so (now or later) by using -c with the switch command. Example:
+2026-12-01T14:45:32.1502597Z 
+2026-12-01T14:45:32.1503037Z   git switch -c <new-branch-name>
+2026-12-01T14:45:32.1503153Z 
+2026-12-01T14:45:32.1503227Z Or undo this operation with:
+2026-12-01T14:45:32.1503318Z 
+2026-12-01T14:45:32.1503376Z   git switch -
+2026-12-01T14:45:32.1503540Z 
+2026-12-01T14:45:32.1503660Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-01T14:45:32.1503823Z 
+2026-12-01T14:45:32.1503970Z HEAD is now at 351a8fd feat: verify and render confidential submissions from a source tarball (#213)
+2026-12-01T14:45:32.1505781Z ##[endgroup]
+2026-12-01T14:45:32.1537457Z [command]/usr/bin/git log -1 --format=%H
+2026-12-01T14:45:32.1554156Z 351a8fde2398f75215fc3e4ada37061d0ef4f151
+2026-12-01T14:45:32.1559453Z ##[group]Removing auth
+2026-12-01T14:45:32.1559648Z Removing SSH command configuration
+2026-12-01T14:45:32.1563156Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:45:32.1585123Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:45:32.1728101Z Removing HTTP extra header
+2026-12-01T14:45:32.1730172Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:45:32.1745057Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T14:45:32.1879348Z Removing includeIf entries pointing to credentials config files
+2026-12-01T14:45:32.1881553Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T14:45:32.1895693Z includeif.gitdir:/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline/.git.path
+2026-12-01T14:45:32.1896496Z includeif.gitdir:/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline/.git/worktrees/*.path
+2026-12-01T14:45:32.1897114Z includeif.gitdir:/github/workspace/pipeline/.git.path
+2026-12-01T14:45:32.1897519Z includeif.gitdir:/github/workspace/pipeline/.git/worktrees/*.path
+2026-12-01T14:45:32.1906632Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline/.git.path
+2026-12-01T14:45:32.1921108Z /home/runner/work/_temp/git-credentials-4a58a4ae-689c-4f86-9cf0-82c7583751d9.config
+2026-12-01T14:45:32.1926916Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-4a58a4ae\-689c\-4f86\-9cf0\-82c7583751d9\.config
+2026-12-01T14:45:32.1949614Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline/.git/worktrees/*.path
+2026-12-01T14:45:32.1962097Z /home/runner/work/_temp/git-credentials-4a58a4ae-689c-4f86-9cf0-82c7583751d9.config
+2026-12-01T14:45:32.1967236Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-4a58a4ae\-689c\-4f86\-9cf0\-82c7583751d9\.config
+2026-12-01T14:45:32.1988442Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/pipeline/.git.path
+2026-12-01T14:45:32.2004373Z /github/runner_temp/git-credentials-4a58a4ae-689c-4f86-9cf0-82c7583751d9.config
+2026-12-01T14:45:32.2008455Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/pipeline/.git.path \/github\/runner_temp\/git\-credentials\-4a58a4ae\-689c\-4f86\-9cf0\-82c7583751d9\.config
+2026-12-01T14:45:32.2030943Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/pipeline/.git/worktrees/*.path
+2026-12-01T14:45:32.2047220Z /github/runner_temp/git-credentials-4a58a4ae-689c-4f86-9cf0-82c7583751d9.config
+2026-12-01T14:45:32.2051245Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/pipeline/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-4a58a4ae\-689c\-4f86\-9cf0\-82c7583751d9\.config
+2026-12-01T14:45:32.2077417Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T14:45:32.2219957Z Removing credentials config '/home/runner/work/_temp/git-credentials-4a58a4ae-689c-4f86-9cf0-82c7583751d9.config'
+2026-12-01T14:45:32.2225684Z ##[endgroup]
+2026-12-01T14:45:32.2385805Z ##[group]Run actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+2026-12-01T14:45:32.2386068Z with:
+2026-12-01T14:45:32.2386199Z   python-version: 3.11.18
+2026-12-01T14:45:32.2386339Z   check-latest: false
+2026-12-01T14:45:32.2387531Z   token: ***
+2026-12-01T14:45:32.2387660Z   update-environment: true
+2026-12-01T14:45:32.2387807Z   allow-prereleases: false
+2026-12-01T14:45:32.2387947Z   freethreaded: false
+2026-12-01T14:45:32.2388073Z env:
+2026-12-01T14:45:32.2388198Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:32.2388352Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:32.2388525Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:32.2388754Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:45:32.2388911Z ##[endgroup]
+2026-12-01T14:45:32.3656832Z ##[group]Installed versions
+2026-12-01T14:45:32.3663437Z Version 3.11.18 was not found in the local cache
+2026-12-01T14:45:33.9841776Z Version 3.11.18 is available for downloading
+2026-12-01T14:45:33.9842302Z Download from "https://github.com/actions/python-versions/releases/download/3.11.18-40260280589/python-3.11.18-linux-24.04-x64.tar.gz"
+2026-12-01T14:45:34.4156993Z Extract downloaded archive
+2026-12-01T14:45:34.4251083Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/d7b97f61-958b-46d4-bf57-cca58c61f645 -f /home/runner/work/_temp/83e63502-c3f0-40fc-9fc4-8bfbe80459e0
+2026-12-01T14:45:36.0051691Z Execute installation script
+2026-12-01T14:45:36.0124488Z Check if Python hostedtoolcache folder exist...
+2026-12-01T14:45:36.0124704Z Creating Python hostedtoolcache folder...
+2026-12-01T14:45:36.0130994Z Create Python 3.11.18 folder
+2026-12-01T14:45:36.0140584Z Copy Python binaries to hostedtoolcache folder
+2026-12-01T14:45:36.9048908Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+2026-12-01T14:45:36.9077015Z Upgrading pip...
+2026-12-01T14:45:37.9355059Z Collecting pip
+2026-12-01T14:45:37.9545221Z Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+2026-12-01T14:45:37.9594829Z Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+2026-12-01T14:45:37.9910478Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 65.8 MB/s eta 0:00:00
+2026-12-01T14:45:37.9910716Z 
+2026-12-01T14:45:38.0156804Z Installing collected packages: pip
+2026-12-01T14:45:38.0157347Z Attempting uninstall: pip
+2026-12-01T14:45:38.0165802Z Found existing installation: pip 24.0
+2026-12-01T14:45:38.0363711Z Uninstalling pip-24.0:
+2026-12-01T14:45:38.0394413Z Successfully uninstalled pip-24.0
+2026-12-01T14:45:38.5663127Z Successfully installed pip-26.3
+2026-12-01T14:45:38.6061385Z Create complete file
+2026-12-01T14:45:38.6089460Z Successfully set up CPython (3.11.18)
+2026-12-01T14:45:38.6090351Z ##[endgroup]
+2026-12-01T14:45:38.6209810Z ##[group]Run ruby/setup-ruby@95ef2b042f9d7a56d8268cba8559e2842e2ad01b
+2026-12-01T14:45:38.6210017Z with:
+2026-12-01T14:45:38.6210128Z   ruby-version: 3.3.12
+2026-12-01T14:45:38.6210351Z   bundler-cache: true
+2026-12-01T14:45:38.6210505Z   working-directory: pipeline
+2026-12-01T14:45:38.6211723Z   token: ***
+2026-12-01T14:45:38.6211845Z env:
+2026-12-01T14:45:38.6211953Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:38.6212085Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:38.6212236Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:38.6212387Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:45:38.6212545Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:38.6212755Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T14:45:38.6212962Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:38.6213144Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:38.6213664Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:38.6213854Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T14:45:38.6214012Z ##[endgroup]
+2026-12-01T14:45:38.6901758Z ##[group]Modifying PATH
+2026-12-01T14:45:38.6902603Z Entries added to PATH to use selected Ruby:
+2026-12-01T14:45:38.6903499Z   /opt/hostedtoolcache/Ruby/3.3.12/x64/bin
+2026-12-01T14:45:38.6909999Z ##[endgroup]
+2026-12-01T14:45:38.6913793Z ##[group]Downloading Ruby
+2026-12-01T14:45:38.6915213Z https://github.com/ruby/ruby-builder/releases/download/ruby-3.3.12/ruby-3.3.12-ubuntu-24.04-x64.tar.gz
+2026-12-01T14:45:39.1323103Z Took   0.44 seconds
+2026-12-01T14:45:39.1323483Z ##[endgroup]
+2026-12-01T14:45:39.1323707Z ##[group]Extracting  Ruby
+2026-12-01T14:45:39.1360181Z [command]/usr/bin/tar -xz -C /opt/hostedtoolcache/Ruby/3.3.12 -f /home/runner/work/_temp/9bda07c6-f13b-4ef3-8945-afd85b587ac8
+2026-12-01T14:45:39.4987249Z Took   0.37 seconds
+2026-12-01T14:45:39.4987611Z ##[endgroup]
+2026-12-01T14:45:39.4988651Z ##[group]Print Ruby version
+2026-12-01T14:45:39.5010568Z [command]/opt/hostedtoolcache/Ruby/3.3.12/x64/bin/ruby --version
+2026-12-01T14:45:39.5445543Z ruby 3.3.12 (2026-07-16 revision 0581089df9) [x86_64-linux]
+2026-12-01T14:45:39.5451539Z Took   0.05 seconds
+2026-12-01T14:45:39.5451819Z ##[endgroup]
+2026-12-01T14:45:39.5453042Z ##[group]Installing Bundler
+2026-12-01T14:45:39.5457392Z Using Bundler 2.7.2 from Gemfile.lock BUNDLED WITH 2.7.2
+2026-12-01T14:45:39.5460251Z [command]/opt/hostedtoolcache/Ruby/3.3.12/x64/bin/gem install bundler -v 2.7.2
+2026-12-01T14:45:39.9262859Z Successfully installed bundler-2.7.2
+2026-12-01T14:45:39.9263056Z 1 gem installed
+2026-12-01T14:45:39.9282104Z Took   0.38 seconds
+2026-12-01T14:45:39.9282723Z ##[endgroup]
+2026-12-01T14:45:39.9285148Z > bundle install
+2026-12-01T14:45:39.9288057Z Setting BUNDLER_VERSION=2.7.2 for "bundle config|lock" commands below to ensure Bundler 2.7.2 is used
+2026-12-01T14:45:39.9331373Z [command]/opt/hostedtoolcache/Ruby/3.3.12/x64/bin/bundle config set --local path /home/runner/work/PalomarSubmission/PalomarSubmission/pipeline/vendor/bundle
+2026-12-01T14:45:40.0857169Z [command]/opt/hostedtoolcache/Ruby/3.3.12/x64/bin/bundle config set --local deployment true
+2026-12-01T14:45:40.1586105Z ##[group]Print lockfile
+2026-12-01T14:45:40.1605430Z [command]/usr/bin/cat Gemfile.lock
+2026-12-01T14:45:40.1623966Z GEM
+2026-12-01T14:45:40.1624130Z   remote: https://rubygems.org/
+2026-12-01T14:45:40.1624302Z   specs:
+2026-12-01T14:45:40.1624422Z     addressable (2.9.0)
+2026-12-01T14:45:40.1624578Z       public_suffix (>= 2.0.2, < 8.0)
+2026-12-01T14:45:40.1624711Z     dotenv (3.2.0)
+2026-12-01T14:45:40.1624814Z     faraday (2.14.3)
+2026-12-01T14:45:40.1624930Z       faraday-net_http (>= 2.0, < 3.5)
+2026-12-01T14:45:40.1625060Z       json
+2026-12-01T14:45:40.1625158Z       logger
+2026-12-01T14:45:40.1625311Z     faraday-net_http (3.4.4)
+2026-12-01T14:45:40.1625433Z       net-http (~> 0.5)
+2026-12-01T14:45:40.1625897Z     json (2.21.2)
+2026-12-01T14:45:40.1626001Z     licensee (10.0.0)
+2026-12-01T14:45:40.1626111Z       dotenv (>= 2, < 4)
+2026-12-01T14:45:40.1626222Z       octokit (>= 4.20, < 11.0)
+2026-12-01T14:45:40.1626348Z       reverse_markdown (>= 1, < 4)
+2026-12-01T14:45:40.1626470Z       thor (>= 0.19, < 2.0)
+2026-12-01T14:45:40.1626579Z     logger (1.7.0)
+2026-12-01T14:45:40.1626680Z     net-http (0.9.1)
+2026-12-01T14:45:40.1626782Z       uri (>= 0.11.1)
+2026-12-01T14:45:40.1626897Z     nokogiri (1.19.4-aarch64-linux-gnu)
+2026-12-01T14:45:40.1627022Z       racc (~> 1.4)
+2026-12-01T14:45:40.1627130Z     nokogiri (1.19.4-aarch64-linux-musl)
+2026-12-01T14:45:40.1627256Z       racc (~> 1.4)
+2026-12-01T14:45:40.1627367Z     nokogiri (1.19.4-arm-linux-gnu)
+2026-12-01T14:45:40.1627488Z       racc (~> 1.4)
+2026-12-01T14:45:40.1627594Z     nokogiri (1.19.4-arm-linux-musl)
+2026-12-01T14:45:40.1627714Z       racc (~> 1.4)
+2026-12-01T14:45:40.1627818Z     nokogiri (1.19.4-arm64-darwin)
+2026-12-01T14:45:40.1628019Z       racc (~> 1.4)
+2026-12-01T14:45:40.1628126Z     nokogiri (1.19.4-x86_64-darwin)
+2026-12-01T14:45:40.1628243Z       racc (~> 1.4)
+2026-12-01T14:45:40.1628348Z     nokogiri (1.19.4-x86_64-linux-gnu)
+2026-12-01T14:45:40.1628467Z       racc (~> 1.4)
+2026-12-01T14:45:40.1628572Z     nokogiri (1.19.4-x86_64-linux-musl)
+2026-12-01T14:45:40.1628690Z       racc (~> 1.4)
+2026-12-01T14:45:40.1628792Z     octokit (10.0.0)
+2026-12-01T14:45:40.1628897Z       faraday (>= 1, < 3)
+2026-12-01T14:45:40.1629007Z       sawyer (~> 0.9)
+2026-12-01T14:45:40.1629117Z     public_suffix (7.0.5)
+2026-12-01T14:45:40.1629233Z     racc (1.8.1)
+2026-12-01T14:45:40.1629420Z     reverse_markdown (3.0.2)
+2026-12-01T14:45:40.1629580Z       nokogiri
+2026-12-01T14:45:40.1629682Z     sawyer (0.9.3)
+2026-12-01T14:45:40.1629791Z       addressable (>= 2.3.5)
+2026-12-01T14:45:40.1629916Z       faraday (>= 0.17.3, < 3)
+2026-12-01T14:45:40.1630035Z     thor (1.5.0)
+2026-12-01T14:45:40.1630132Z     uri (1.1.1)
+2026-12-01T14:45:40.1630191Z 
+2026-12-01T14:45:40.1630250Z PLATFORMS
+2026-12-01T14:45:40.1630348Z   aarch64-linux-gnu
+2026-12-01T14:45:40.1630454Z   aarch64-linux-musl
+2026-12-01T14:45:40.1630559Z   arm-linux-gnu
+2026-12-01T14:45:40.1630657Z   arm-linux-musl
+2026-12-01T14:45:40.1630754Z   arm64-darwin
+2026-12-01T14:45:40.1630850Z   x86_64-darwin
+2026-12-01T14:45:40.1630946Z   x86_64-linux-gnu
+2026-12-01T14:45:40.1631043Z   x86_64-linux-musl
+2026-12-01T14:45:40.1631106Z 
+2026-12-01T14:45:40.1631152Z DEPENDENCIES
+2026-12-01T14:45:40.1631251Z   licensee (= 10.0.0)
+2026-12-01T14:45:40.1631315Z 
+2026-12-01T14:45:40.1631360Z BUNDLED WITH
+2026-12-01T14:45:40.1631480Z    2.7.2
+2026-12-01T14:45:40.1631833Z ##[endgroup]
+2026-12-01T14:45:40.1643874Z Cache key: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.3.12-wd-/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline-with--without--only--Gemfile.lock-d93caad3b41ab81138c1770dcde1415ac9aa47e8e469ea25b3f876a9f3d2cdff
+2026-12-01T14:45:40.2738453Z Cache hit for: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.3.12-wd-/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline-with--without--only--Gemfile.lock-d93caad3b41ab81138c1770dcde1415ac9aa47e8e469ea25b3f876a9f3d2cdff
+2026-12-01T14:45:40.8518977Z Received 11701699 of 11701699 (100.0%), 25.2 MBs/sec
+2026-12-01T14:45:40.8519481Z Cache Size: ~11 MB (11701699 B)
+2026-12-01T14:45:40.8550675Z [command]/usr/bin/tar -xf /home/runner/work/_temp/0139ca11-37bf-4897-a8de-27d5978f67b4/cache.tzst -P -C /home/runner/work/PalomarSubmission/PalomarSubmission --use-compress-program unzstd
+2026-12-01T14:45:40.9565960Z Cache restored successfully
+2026-12-01T14:45:40.9570017Z Found cache for key: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.3.12-wd-/home/runner/work/PalomarSubmission/PalomarSubmission/pipeline-with--without--only--Gemfile.lock-d93caad3b41ab81138c1770dcde1415ac9aa47e8e469ea25b3f876a9f3d2cdff
+2026-12-01T14:45:40.9590346Z [command]/opt/hostedtoolcache/Ruby/3.3.12/x64/bin/bundle install --jobs 8
+2026-12-01T14:45:41.2119237Z Bundle complete! 1 Gemfile dependency, 17 gems now installed.
+2026-12-01T14:45:41.2119520Z Bundled gems are installed into `./vendor/bundle`
+2026-12-01T14:45:41.2216469Z Took   1.29 seconds
+2026-12-01T14:45:41.2297061Z ##[group]Run python -m pip install --disable-pip-version-check --require-hashes --no-deps -r pipeline/requirements.txt
+2026-12-01T14:45:41.2297482Z [36;1mpython -m pip install --disable-pip-version-check --require-hashes --no-deps -r pipeline/requirements.txt[0m
+2026-12-01T14:45:41.2305224Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:45:41.2305373Z env:
+2026-12-01T14:45:41.2305493Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:41.2305637Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:41.2305800Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:41.2305958Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:45:41.2306128Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:41.2306338Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T14:45:41.2306693Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:41.2306881Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:41.2307098Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:41.2307289Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T14:45:41.2307453Z ##[endgroup]
+2026-12-01T14:45:41.4371889Z Collecting PyYAML==6.0.3 (from -r pipeline/requirements.txt (line 1))
+2026-12-01T14:45:41.4634624Z   Downloading pyyaml-6.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (806 kB)
+2026-12-01T14:45:41.4872471Z      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 806.6/806.6 kB 114.0 MB/s  0:00:00
+2026-12-01T14:45:41.5039797Z Installing collected packages: PyYAML
+2026-12-01T14:45:41.5321591Z Successfully installed PyYAML-6.0.3
+2026-12-01T14:45:41.5648076Z ##[group]Run python - <<'PYTHON'
+2026-12-01T14:45:41.5648356Z [36;1mpython - <<'PYTHON'[0m
+2026-12-01T14:45:41.5648510Z [36;1mimport json, os, pathlib[0m
+2026-12-01T14:45:41.5648720Z [36;1mpath = pathlib.Path(os.environ["RUNNER_TEMP"], "submission-inputs.json")[0m
+2026-12-01T14:45:41.5649087Z [36;1mpath.write_text(json.dumps({"inputs": json.loads(os.environ["PALOMAR_INPUTS"])}))[0m
+2026-12-01T14:45:41.5649326Z [36;1mPYTHON[0m
+2026-12-01T14:45:41.5649483Z [36;1mpython pipeline/scripts/verify_submission.py prepare \[0m
+2026-12-01T14:45:41.5649695Z [36;1m  --event "$RUNNER_TEMP/submission-inputs.json" \[0m
+2026-12-01T14:45:41.5649874Z [36;1m  --work-dir "$RUNNER_TEMP/palomar" \[0m
+2026-12-01T14:45:41.5650049Z [36;1m  --output "$RUNNER_TEMP/mechanical-report.json" \[0m
+2026-12-01T14:45:41.5650311Z [36;1m  --licensee "$(command -v bundle)"[0m
+2026-12-01T14:45:41.5657247Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:45:41.5657388Z env:
+2026-12-01T14:45:41.5657529Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:41.5657678Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:41.5657838Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:41.5657999Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:45:41.5658164Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:41.5658376Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T14:45:41.5658583Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:41.5658774Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:41.5659053Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:41.5659289Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T14:45:41.5659534Z   BUNDLE_GEMFILE: /home/runner/work/PalomarSubmission/PalomarSubmission/pipeline/Gemfile
+2026-12-01T14:45:41.5660162Z   PALOMAR_INPUTS: {
+  "repository": "alexcour/couret-fourier-three",
+  "commit": "8f1db97e335abbfd4bb88e8441a7f564ef878917",
+  "request_id": "rmwfvnmc1hzw",
+  "mode": "full",
+  "options": "{\"authorization_relationship\":\"I am a responsible author or maintainer\",\"comparator_config_path\":\"comparator-fourier.json\"}"
+}
+2026-12-01T14:45:41.5660691Z ##[endgroup]
+2026-12-01T14:45:42.8172820Z ##[group]Run jlumbroso/free-disk-space@54081f138730dfa15788a46383842cd2f914a1be
+2026-12-01T14:45:42.8173071Z with:
+2026-12-01T14:45:42.8173179Z   tool-cache: false
+2026-12-01T14:45:42.8173289Z   android: true
+2026-12-01T14:45:42.8173390Z   dotnet: true
+2026-12-01T14:45:42.8173492Z   haskell: true
+2026-12-01T14:45:42.8173599Z   large-packages: false
+2026-12-01T14:45:42.8173714Z   docker-images: true
+2026-12-01T14:45:42.8173822Z   swap-storage: false
+2026-12-01T14:45:42.8173929Z env:
+2026-12-01T14:45:42.8174038Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:42.8174174Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:42.8174328Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:42.8174478Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:45:42.8174644Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:42.8175077Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T14:45:42.8175323Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:42.8175513Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:42.8175906Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:42.8176140Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T14:45:42.8176304Z ##[endgroup]
+2026-12-01T14:45:42.8219929Z ##[start-action display=Run # ======;id=disk.__run]
+2026-12-01T14:45:42.8236018Z ##[group]Run # ======
+2026-12-01T14:45:42.8236259Z [36;1m[0m
+2026-12-01T14:45:42.8236360Z [36;1m# ======[0m
+2026-12-01T14:45:42.8236468Z [36;1m# MACROS[0m
+2026-12-01T14:45:42.8236578Z [36;1m# ======[0m
+2026-12-01T14:45:42.8236677Z [36;1m[0m
+2026-12-01T14:45:42.8236789Z [36;1m# macro to print a line of equals[0m
+2026-12-01T14:45:42.8236934Z [36;1m# (silly but works)[0m
+2026-12-01T14:45:42.8237064Z [36;1mprintSeparationLine() {[0m
+2026-12-01T14:45:42.8237206Z [36;1m  str=${1:=}[0m
+2026-12-01T14:45:42.8237319Z [36;1m  num=${2:-80}[0m
+2026-12-01T14:45:42.8237439Z [36;1m  counter=1[0m
+2026-12-01T14:45:42.8237546Z [36;1m  output=""[0m
+2026-12-01T14:45:42.8237666Z [36;1m  while [ $counter -le $num ][0m
+2026-12-01T14:45:42.8237796Z [36;1m  do[0m
+2026-12-01T14:45:42.8237903Z [36;1m     output="${output}${str}"[0m
+2026-12-01T14:45:42.8238035Z [36;1m     counter=$((counter+1))[0m
+2026-12-01T14:45:42.8238160Z [36;1m  done[0m
+2026-12-01T14:45:42.8238267Z [36;1m  echo "${output}"[0m
+2026-12-01T14:45:42.8238383Z [36;1m}[0m
+2026-12-01T14:45:42.8238475Z [36;1m[0m
+2026-12-01T14:45:42.8238587Z [36;1m# macro to compute available space[0m
+2026-12-01T14:45:42.8238768Z [36;1m# REF: https://unix.stackexchange.com/a/42049/60849[0m
+2026-12-01T14:45:42.8238962Z [36;1m# REF: https://stackoverflow.com/a/450821/408734[0m
+2026-12-01T14:45:42.8239189Z [36;1mgetAvailableSpace() { echo $(df -a $1 | awk 'NR > 1 {avail+=$4} END {print avail}'); }[0m
+2026-12-01T14:45:42.8239392Z [36;1m[0m
+2026-12-01T14:45:42.8239532Z [36;1m# macro to make Kb human readable (assume the input is Kb)[0m
+2026-12-01T14:45:42.8239726Z [36;1m# REF: https://unix.stackexchange.com/a/44087/60849[0m
+2026-12-01T14:45:42.8239951Z [36;1mformatByteCount() { echo $(numfmt --to=iec-i --suffix=B --padding=7 $1'000'); }[0m
+2026-12-01T14:45:42.8240149Z [36;1m[0m
+2026-12-01T14:45:42.8240255Z [36;1m# macro to output saved space[0m
+2026-12-01T14:45:42.8240391Z [36;1mprintSavedSpace() {[0m
+2026-12-01T14:45:42.8240512Z [36;1m  saved=${1}[0m
+2026-12-01T14:45:42.8240626Z [36;1m  title=${2:-}[0m
+2026-12-01T14:45:42.8240732Z [36;1m[0m
+2026-12-01T14:45:42.8240826Z [36;1m  echo ""[0m
+2026-12-01T14:45:42.8240957Z [36;1m  printSeparationLine '*' 80[0m
+2026-12-01T14:45:42.8241094Z [36;1m  if [ ! -z "${title}" ]; then[0m
+2026-12-01T14:45:42.8241258Z [36;1m    echo "=> ${title}: Saved $(formatByteCount $saved)"[0m
+2026-12-01T14:45:42.8241411Z [36;1m  else[0m
+2026-12-01T14:45:42.8241539Z [36;1m    echo "=> Saved $(formatByteCount $saved)"[0m
+2026-12-01T14:45:42.8241829Z [36;1m  fi[0m
+2026-12-01T14:45:42.8241945Z [36;1m  printSeparationLine '*' 80[0m
+2026-12-01T14:45:42.8242080Z [36;1m  echo ""[0m
+2026-12-01T14:45:42.8242183Z [36;1m}[0m
+2026-12-01T14:45:42.8242278Z [36;1m[0m
+2026-12-01T14:45:42.8242392Z [36;1m# macro to print output of dh with caption[0m
+2026-12-01T14:45:42.8242540Z [36;1mprintDH() {[0m
+2026-12-01T14:45:42.8242651Z [36;1m  caption=${1:-}[0m
+2026-12-01T14:45:42.8242762Z [36;1m[0m
+2026-12-01T14:45:42.8242862Z [36;1m  printSeparationLine '=' 80[0m
+2026-12-01T14:45:42.8242997Z [36;1m  echo "${caption}"[0m
+2026-12-01T14:45:42.8243111Z [36;1m  echo ""[0m
+2026-12-01T14:45:42.8243221Z [36;1m  echo "$ dh -h /"[0m
+2026-12-01T14:45:42.8243338Z [36;1m  echo ""[0m
+2026-12-01T14:45:42.8243446Z [36;1m  df -h /[0m
+2026-12-01T14:45:42.8243553Z [36;1m  echo "$ dh -a /"[0m
+2026-12-01T14:45:42.8243670Z [36;1m  echo ""[0m
+2026-12-01T14:45:42.8243835Z [36;1m  df -a /[0m
+2026-12-01T14:45:42.8243948Z [36;1m  echo "$ dh -a"[0m
+2026-12-01T14:45:42.8244073Z [36;1m  echo ""[0m
+2026-12-01T14:45:42.8244176Z [36;1m  df -a[0m
+2026-12-01T14:45:42.8244286Z [36;1m  printSeparationLine '=' 80[0m
+2026-12-01T14:45:42.8244412Z [36;1m}[0m
+2026-12-01T14:45:42.8244508Z [36;1m[0m
+2026-12-01T14:45:42.8244598Z [36;1m[0m
+2026-12-01T14:45:42.8244687Z [36;1m[0m
+2026-12-01T14:45:42.8244777Z [36;1m# ======[0m
+2026-12-01T14:45:42.8244877Z [36;1m# SCRIPT[0m
+2026-12-01T14:45:42.8244980Z [36;1m# ======[0m
+2026-12-01T14:45:42.8245199Z [36;1m[0m
+2026-12-01T14:45:42.8245330Z [36;1m# Display initial disk space stats[0m
+2026-12-01T14:45:42.8245471Z [36;1m[0m
+2026-12-01T14:45:42.8245590Z [36;1mAVAILABLE_INITIAL=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8245770Z [36;1mAVAILABLE_ROOT_INITIAL=$(getAvailableSpace '/')[0m
+2026-12-01T14:45:42.8245923Z [36;1m[0m
+2026-12-01T14:45:42.8246030Z [36;1mprintDH "BEFORE CLEAN-UP:"[0m
+2026-12-01T14:45:42.8246170Z [36;1mecho ""[0m
+2026-12-01T14:45:42.8246271Z [36;1m[0m
+2026-12-01T14:45:42.8246363Z [36;1m[0m
+2026-12-01T14:45:42.8246469Z [36;1m# Option: Remove Android library[0m
+2026-12-01T14:45:42.8246602Z [36;1m[0m
+2026-12-01T14:45:42.8246699Z [36;1mif [[ true == 'true' ]]; then[0m
+2026-12-01T14:45:42.8246836Z [36;1m  BEFORE=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8246961Z [36;1m  [0m
+2026-12-01T14:45:42.8247086Z [36;1m  sudo rm -rf /usr/local/lib/android || true[0m
+2026-12-01T14:45:42.8247229Z [36;1m[0m
+2026-12-01T14:45:42.8247333Z [36;1m  AFTER=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8247467Z [36;1m  SAVED=$((AFTER-BEFORE))[0m
+2026-12-01T14:45:42.8247616Z [36;1m  printSavedSpace $SAVED "Android library"[0m
+2026-12-01T14:45:42.8247763Z [36;1mfi[0m
+2026-12-01T14:45:42.8247857Z [36;1m[0m
+2026-12-01T14:45:42.8247955Z [36;1m# Option: Remove .NET runtime[0m
+2026-12-01T14:45:42.8248077Z [36;1m[0m
+2026-12-01T14:45:42.8248176Z [36;1mif [[ true == 'true' ]]; then[0m
+2026-12-01T14:45:42.8248307Z [36;1m  BEFORE=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8248430Z [36;1m[0m
+2026-12-01T14:45:42.8248614Z [36;1m  # https://github.community/t/bigger-github-hosted-runners-disk-space/17267/11[0m
+2026-12-01T14:45:42.8248843Z [36;1m  sudo rm -rf /usr/share/dotnet || true[0m
+2026-12-01T14:45:42.8248982Z [36;1m  [0m
+2026-12-01T14:45:42.8249087Z [36;1m  AFTER=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8249221Z [36;1m  SAVED=$((AFTER-BEFORE))[0m
+2026-12-01T14:45:42.8249408Z [36;1m  printSavedSpace $SAVED ".NET runtime"[0m
+2026-12-01T14:45:42.8249577Z [36;1mfi[0m
+2026-12-01T14:45:42.8249678Z [36;1m[0m
+2026-12-01T14:45:42.8249781Z [36;1m# Option: Remove Haskell runtime[0m
+2026-12-01T14:45:42.8249914Z [36;1m[0m
+2026-12-01T14:45:42.8250085Z [36;1mif [[ true == 'true' ]]; then[0m
+2026-12-01T14:45:42.8250243Z [36;1m  BEFORE=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8250367Z [36;1m[0m
+2026-12-01T14:45:42.8250473Z [36;1m  sudo rm -rf /opt/ghc || true[0m
+2026-12-01T14:45:42.8250629Z [36;1m  sudo rm -rf /usr/local/.ghcup || true[0m
+2026-12-01T14:45:42.8250770Z [36;1m  [0m
+2026-12-01T14:45:42.8250971Z [36;1m  AFTER=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8251105Z [36;1m  SAVED=$((AFTER-BEFORE))[0m
+2026-12-01T14:45:42.8251255Z [36;1m  printSavedSpace $SAVED "Haskell runtime"[0m
+2026-12-01T14:45:42.8251399Z [36;1mfi[0m
+2026-12-01T14:45:42.8251496Z [36;1m[0m
+2026-12-01T14:45:42.8251602Z [36;1m# Option: Remove large packages[0m
+2026-12-01T14:45:42.8251831Z [36;1m# REF: https://github.com/apache/flink/blob/master/tools/azure-pipelines/free_disk_space.sh[0m
+2026-12-01T14:45:42.8252047Z [36;1m[0m
+2026-12-01T14:45:42.8252147Z [36;1mif [[ false == 'true' ]]; then[0m
+2026-12-01T14:45:42.8252299Z [36;1m  BEFORE=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8252424Z [36;1m  [0m
+2026-12-01T14:45:42.8252704Z [36;1m  sudo apt-get remove -y '^aspnetcore-.*' || echo "::warning::The command [sudo apt-get remove -y '^aspnetcore-.*'] failed to complete successfully. Proceeding..."[0m
+2026-12-01T14:45:42.8253249Z [36;1m  sudo apt-get remove -y '^dotnet-.*' --fix-missing || echo "::warning::The command [sudo apt-get remove -y '^dotnet-.*' --fix-missing] failed to complete successfully. Proceeding..."[0m
+2026-12-01T14:45:42.8253758Z [36;1m  sudo apt-get remove -y '^llvm-.*' --fix-missing || echo "::warning::The command [sudo apt-get remove -y '^llvm-.*' --fix-missing] failed to complete successfully. Proceeding..."[0m
+2026-12-01T14:45:42.8254258Z [36;1m  sudo apt-get remove -y 'php.*' --fix-missing || echo "::warning::The command [sudo apt-get remove -y 'php.*' --fix-missing] failed to complete successfully. Proceeding..."[0m
+2026-12-01T14:45:42.8254761Z [36;1m  sudo apt-get remove -y '^mongodb-.*' --fix-missing || echo "::warning::The command [sudo apt-get remove -y '^mongodb-.*' --fix-missing] failed to complete successfully. Proceeding..."[0m
+2026-12-01T14:45:42.8255407Z [36;1m  sudo apt-get remove -y '^mysql-.*' --fix-missing || echo "::warning::The command [sudo apt-get remove -y '^mysql-.*' --fix-missing] failed to complete successfully. Proceeding..."[0m
+2026-12-01T14:45:42.8256312Z [36;1m  sudo apt-get remove -y azure-cli google-chrome-stable firefox powershell mono-devel libgl1-mesa-dri --fix-missing || echo "::warning::The command [sudo apt-get remove -y azure-cli google-chrome-stable firefox powershell mono-devel libgl1-mesa-dri --fix-missing] failed to complete successfully. Proceeding..."[0m
+2026-12-01T14:45:42.8257077Z [36;1m  sudo apt-get remove -y google-cloud-sdk --fix-missing || echo "::debug::The command [sudo apt-get remove -y google-cloud-sdk --fix-missing] failed to complete successfully. Proceeding..."[0m
+2026-12-01T14:45:42.8257640Z [36;1m  sudo apt-get remove -y google-cloud-cli --fix-missing || echo "::debug::The command [sudo apt-get remove -y google-cloud-cli --fix-missing] failed to complete successfully. Proceeding..."[0m
+2026-12-01T14:45:42.8258133Z [36;1m  sudo apt-get autoremove -y || echo "::warning::The command [sudo apt-get autoremove -y] failed to complete successfully. Proceeding..."[0m
+2026-12-01T14:45:42.8258679Z [36;1m  sudo apt-get clean || echo "::warning::The command [sudo apt-get clean] failed to complete successfully. Proceeding..."[0m
+2026-12-01T14:45:42.8258962Z [36;1m[0m
+2026-12-01T14:45:42.8259081Z [36;1m  AFTER=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8259229Z [36;1m  SAVED=$((AFTER-BEFORE))[0m
+2026-12-01T14:45:42.8259401Z [36;1m  printSavedSpace $SAVED "Large misc. packages"[0m
+2026-12-01T14:45:42.8259555Z [36;1mfi[0m
+2026-12-01T14:45:42.8259654Z [36;1m[0m
+2026-12-01T14:45:42.8259757Z [36;1m# Option: Remove Docker images[0m
+2026-12-01T14:45:42.8259888Z [36;1m[0m
+2026-12-01T14:45:42.8259988Z [36;1mif [[ true == 'true' ]]; then[0m
+2026-12-01T14:45:42.8260123Z [36;1m  BEFORE=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8260248Z [36;1m[0m
+2026-12-01T14:45:42.8260371Z [36;1m  sudo docker image prune --all --force || true[0m
+2026-12-01T14:45:42.8260523Z [36;1m[0m
+2026-12-01T14:45:42.8260628Z [36;1m  AFTER=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8260762Z [36;1m  SAVED=$((AFTER-BEFORE))[0m
+2026-12-01T14:45:42.8261013Z [36;1m  printSavedSpace $SAVED "Docker images"[0m
+2026-12-01T14:45:42.8261162Z [36;1mfi[0m
+2026-12-01T14:45:42.8261259Z [36;1m[0m
+2026-12-01T14:45:42.8261360Z [36;1m# Option: Remove tool cache[0m
+2026-12-01T14:45:42.8261587Z [36;1m# REF: https://github.com/actions/virtual-environments/issues/2875#issuecomment-1163392159[0m
+2026-12-01T14:45:42.8261815Z [36;1m[0m
+2026-12-01T14:45:42.8261916Z [36;1mif [[ false == 'true' ]]; then[0m
+2026-12-01T14:45:42.8262053Z [36;1m  BEFORE=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8262178Z [36;1m[0m
+2026-12-01T14:45:42.8262301Z [36;1m  sudo rm -rf "$AGENT_TOOLSDIRECTORY" || true[0m
+2026-12-01T14:45:42.8262445Z [36;1m  [0m
+2026-12-01T14:45:42.8262554Z [36;1m  AFTER=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8262689Z [36;1m  SAVED=$((AFTER-BEFORE))[0m
+2026-12-01T14:45:42.8262834Z [36;1m  printSavedSpace $SAVED "Tool cache"[0m
+2026-12-01T14:45:42.8263007Z [36;1mfi[0m
+2026-12-01T14:45:42.8263102Z [36;1m[0m
+2026-12-01T14:45:42.8263207Z [36;1m# Option: Remove Swap storage[0m
+2026-12-01T14:45:42.8263336Z [36;1m[0m
+2026-12-01T14:45:42.8263437Z [36;1mif [[ false == 'true' ]]; then[0m
+2026-12-01T14:45:42.8263573Z [36;1m  BEFORE=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8263698Z [36;1m[0m
+2026-12-01T14:45:42.8263801Z [36;1m  sudo swapoff -a || true[0m
+2026-12-01T14:45:42.8263937Z [36;1m  sudo rm -f /mnt/swapfile || true[0m
+2026-12-01T14:45:42.8264080Z [36;1m  free -h[0m
+2026-12-01T14:45:42.8264186Z [36;1m  [0m
+2026-12-01T14:45:42.8264292Z [36;1m  AFTER=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8264431Z [36;1m  SAVED=$((AFTER-BEFORE))[0m
+2026-12-01T14:45:42.8264576Z [36;1m  printSavedSpace $SAVED "Swap storage"[0m
+2026-12-01T14:45:42.8264715Z [36;1mfi[0m
+2026-12-01T14:45:42.8264810Z [36;1m[0m
+2026-12-01T14:45:42.8264906Z [36;1m[0m
+2026-12-01T14:45:42.8264996Z [36;1m[0m
+2026-12-01T14:45:42.8265216Z [36;1m# Output saved space statistic[0m
+2026-12-01T14:45:42.8265441Z [36;1m[0m
+2026-12-01T14:45:42.8265583Z [36;1mAVAILABLE_END=$(getAvailableSpace)[0m
+2026-12-01T14:45:42.8265754Z [36;1mAVAILABLE_ROOT_END=$(getAvailableSpace '/')[0m
+2026-12-01T14:45:42.8265905Z [36;1m[0m
+2026-12-01T14:45:42.8266005Z [36;1mecho ""[0m
+2026-12-01T14:45:42.8266124Z [36;1mprintDH "AFTER CLEAN-UP:"[0m
+2026-12-01T14:45:42.8266253Z [36;1m[0m
+2026-12-01T14:45:42.8266349Z [36;1mecho ""[0m
+2026-12-01T14:45:42.8266453Z [36;1mecho ""[0m
+2026-12-01T14:45:42.8266554Z [36;1m[0m
+2026-12-01T14:45:42.8266700Z [36;1mecho "/dev/root:"[0m
+2026-12-01T14:45:42.8266881Z [36;1mprintSavedSpace $((AVAILABLE_ROOT_END - AVAILABLE_ROOT_INITIAL))[0m
+2026-12-01T14:45:42.8267071Z [36;1mecho "overall:"[0m
+2026-12-01T14:45:42.8267229Z [36;1mprintSavedSpace $((AVAILABLE_END - AVAILABLE_INITIAL))[0m
+2026-12-01T14:45:42.8273886Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-01T14:45:42.8274106Z env:
+2026-12-01T14:45:42.8274224Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:42.8274373Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:42.8274572Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:42.8274727Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:45:42.8274899Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:42.8275243Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T14:45:42.8275487Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:42.8275729Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:42.8275925Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:42.8276135Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T14:45:42.8276300Z ##[endgroup]
+2026-12-01T14:45:42.8334069Z ================================================================================
+2026-12-01T14:45:42.8334267Z BEFORE CLEAN-UP:
+2026-12-01T14:45:42.8334338Z 
+2026-12-01T14:45:42.8334383Z $ dh -h /
+2026-12-01T14:45:42.8334442Z 
+2026-12-01T14:45:42.8340634Z Filesystem      Size  Used Avail Use% Mounted on
+2026-12-01T14:45:42.8340815Z overlay         158G  1.3G  157G   1% /
+2026-12-01T14:45:42.8341356Z $ dh -a /
+2026-12-01T14:45:42.8341474Z 
+2026-12-01T14:45:42.8347432Z Filesystem     1K-blocks    Used Available Use% Mounted on
+2026-12-01T14:45:42.8347651Z overlay        165156044 1348924 163790736   1% /
+2026-12-01T14:45:42.8347942Z $ dh -a
+2026-12-01T14:45:42.8348023Z 
+2026-12-01T14:45:42.8354709Z Filesystem     1K-blocks    Used Available Use% Mounted on
+2026-12-01T14:45:42.8354933Z overlay        165156044 1348924 163790736   1% /
+2026-12-01T14:45:42.8355112Z proc                   0       0         0    - /proc
+2026-12-01T14:45:42.8355373Z tmpfs              65536       0     65536   0% /dev
+2026-12-01T14:45:42.8355599Z sysfs                  0       0         0    - /sys
+2026-12-01T14:45:42.8355784Z devpts                 0       0         0    - /dev/pts
+2026-12-01T14:45:42.8356193Z shm             16777216       0  16777216   0% /dev/shm
+2026-12-01T14:45:42.8356379Z mqueue                 0       0         0    - /dev/mqueue
+2026-12-01T14:45:42.8356565Z /dev/vde          223496  190876     27380  88% /nsc/bin
+2026-12-01T14:45:42.8356751Z /dev/vdb          685192  393264    276516  59% /vendor/docker
+2026-12-01T14:45:42.8357176Z /dev/vdf          867524  450112    401028  53% /nsc/powertoys
+2026-12-01T14:45:42.8357504Z overlay        165156044 1348924 163790736   1% /opt/github-runner-pkg
+2026-12-01T14:45:42.8357804Z none            16463312     128  16463184   1% /run/secrets
+2026-12-01T14:45:42.8358040Z /dev/root      165156044 1348924 163790736   1% /etc/homebrew/curlrc
+2026-12-01T14:45:42.8358221Z none            16463312     128  16463184   1% /run/nsc
+2026-12-01T14:45:42.8358507Z /dev/root      165156044 1348924 163790736   1% /opt/namespace/mounted_prejob.sh
+2026-12-01T14:45:42.8358733Z /dev/root      165156044 1348924 163790736   1% /home/runner/entry.sh
+2026-12-01T14:45:42.8358926Z none            16463312     128  16463184   1% /run/ssh
+2026-12-01T14:45:42.8359106Z /dev/root      165156044 1348924 163790736   1% /run/docker.sock
+2026-12-01T14:45:42.8359291Z cgroup                 0       0         0    - /sys/fs/cgroup
+2026-12-01T14:45:42.8359504Z /dev/root      165156044 1348924 163790736   1% /home/runner/.docker/cli-plugins
+2026-12-01T14:45:42.8359753Z /dev/vdb          685192  393264    276516  59% /usr/local/lib/docker/cli-plugins/docker-compose
+2026-12-01T14:45:42.8360014Z /dev/vdb          685192  393264    276516  59% /usr/local/lib/docker/cli-plugins/docker-buildx
+2026-12-01T14:45:42.8360243Z /dev/root      165156044 1348924 163790736   1% /etc/resolv.conf
+2026-12-01T14:45:42.8360418Z /dev/root      165156044 1348924 163790736   1% /etc/hosts
+2026-12-01T14:45:42.8360594Z /dev/root      165156044 1348924 163790736   1% /etc/hostname
+2026-12-01T14:45:42.8360776Z ================================================================================
+2026-12-01T14:45:42.8360896Z 
+2026-12-01T14:45:57.3603052Z 
+2026-12-01T14:45:57.3605736Z ********************************************************************************
+2026-12-01T14:45:57.3619618Z numfmt: invalid option -- '1'
+2026-12-01T14:45:57.3619835Z Try 'numfmt --help' for more information.
+2026-12-01T14:45:57.3621191Z => Android library: Saved 
+2026-12-01T14:45:57.3623958Z ********************************************************************************
+2026-12-01T14:45:57.3624100Z 
+2026-12-01T14:45:58.1946638Z 
+2026-12-01T14:45:58.1949168Z ********************************************************************************
+2026-12-01T14:45:58.1958895Z => .NET runtime: Saved 0B
+2026-12-01T14:45:58.1961508Z ********************************************************************************
+2026-12-01T14:45:58.1961713Z 
+2026-12-01T14:45:58.2076876Z 
+2026-12-01T14:45:58.2079285Z ********************************************************************************
+2026-12-01T14:45:58.2090085Z => Haskell runtime: Saved 0B
+2026-12-01T14:45:58.2093057Z ********************************************************************************
+2026-12-01T14:45:58.2093226Z 
+2026-12-01T14:45:58.2430667Z Total reclaimed space: 0B
+2026-12-01T14:45:58.2452671Z 
+2026-12-01T14:45:58.2456119Z ********************************************************************************
+2026-12-01T14:45:58.2464640Z => Docker images: Saved 0B
+2026-12-01T14:45:58.2467201Z ********************************************************************************
+2026-12-01T14:45:58.2467340Z 
+2026-12-01T14:45:58.2493836Z 
+2026-12-01T14:45:58.2496780Z ================================================================================
+2026-12-01T14:45:58.2496992Z AFTER CLEAN-UP:
+2026-12-01T14:45:58.2497065Z 
+2026-12-01T14:45:58.2497118Z $ dh -h /
+2026-12-01T14:45:58.2497176Z 
+2026-12-01T14:45:58.2501491Z Filesystem      Size  Used Avail Use% Mounted on
+2026-12-01T14:45:58.2501669Z overlay         158G  1.3G  157G   1% /
+2026-12-01T14:45:58.2502128Z $ dh -a /
+2026-12-01T14:45:58.2502186Z 
+2026-12-01T14:45:58.2507252Z Filesystem     1K-blocks    Used Available Use% Mounted on
+2026-12-01T14:45:58.2507461Z overlay        165156044 1348960 163790700   1% /
+2026-12-01T14:45:58.2507614Z $ dh -a
+2026-12-01T14:45:58.2507672Z 
+2026-12-01T14:45:58.2513596Z Filesystem     1K-blocks    Used Available Use% Mounted on
+2026-12-01T14:45:58.2514027Z overlay        165156044 1348960 163790700   1% /
+2026-12-01T14:45:58.2514304Z proc                   0       0         0    - /proc
+2026-12-01T14:45:58.2514479Z tmpfs              65536       0     65536   0% /dev
+2026-12-01T14:45:58.2514638Z sysfs                  0       0         0    - /sys
+2026-12-01T14:45:58.2514801Z devpts                 0       0         0    - /dev/pts
+2026-12-01T14:45:58.2514964Z shm             16777216       0  16777216   0% /dev/shm
+2026-12-01T14:45:58.2515126Z mqueue                 0       0         0    - /dev/mqueue
+2026-12-01T14:45:58.2515295Z /dev/vde          223496  190876     27380  88% /nsc/bin
+2026-12-01T14:45:58.2515489Z /dev/vdb          685192  393264    276516  59% /vendor/docker
+2026-12-01T14:45:58.2515676Z /dev/vdf          867524  450112    401028  53% /nsc/powertoys
+2026-12-01T14:45:58.2515876Z overlay        165156044 1348960 163790700   1% /opt/github-runner-pkg
+2026-12-01T14:45:58.2516063Z none            16463312     128  16463184   1% /run/secrets
+2026-12-01T14:45:58.2516248Z /dev/root      165156044 1348960 163790700   1% /etc/homebrew/curlrc
+2026-12-01T14:45:58.2516450Z none            16463312     128  16463184   1% /run/nsc
+2026-12-01T14:45:58.2516822Z /dev/root      165156044 1348960 163790700   1% /opt/namespace/mounted_prejob.sh
+2026-12-01T14:45:58.2517202Z /dev/root      165156044 1348960 163790700   1% /home/runner/entry.sh
+2026-12-01T14:45:58.2517464Z none            16463312     128  16463184   1% /run/ssh
+2026-12-01T14:45:58.2517645Z /dev/root      165156044 1348960 163790700   1% /run/docker.sock
+2026-12-01T14:45:58.2517831Z cgroup                 0       0         0    - /sys/fs/cgroup
+2026-12-01T14:45:58.2518053Z /dev/root      165156044 1348960 163790700   1% /home/runner/.docker/cli-plugins
+2026-12-01T14:45:58.2518301Z /dev/vdb          685192  393264    276516  59% /usr/local/lib/docker/cli-plugins/docker-compose
+2026-12-01T14:45:58.2518561Z /dev/vdb          685192  393264    276516  59% /usr/local/lib/docker/cli-plugins/docker-buildx
+2026-12-01T14:45:58.2518781Z /dev/root      165156044 1348960 163790700   1% /etc/resolv.conf
+2026-12-01T14:45:58.2518962Z /dev/root      165156044 1348960 163790700   1% /etc/hosts
+2026-12-01T14:45:58.2519170Z /dev/root      165156044 1348960 163790700   1% /etc/hostname
+2026-12-01T14:45:58.2519484Z ================================================================================
+2026-12-01T14:45:58.2519690Z 
+2026-12-01T14:45:58.2519695Z 
+2026-12-01T14:45:58.2519783Z /dev/root:
+2026-12-01T14:45:58.2519857Z 
+2026-12-01T14:45:58.2519930Z ********************************************************************************
+2026-12-01T14:45:58.2526418Z numfmt: invalid option -- '3'
+2026-12-01T14:45:58.2526711Z Try 'numfmt --help' for more information.
+2026-12-01T14:45:58.2528064Z => Saved 
+2026-12-01T14:45:58.2530460Z ********************************************************************************
+2026-12-01T14:45:58.2530666Z 
+2026-12-01T14:45:58.2530736Z overall:
+2026-12-01T14:45:58.2530827Z 
+2026-12-01T14:45:58.2533095Z ********************************************************************************
+2026-12-01T14:45:58.2540174Z numfmt: invalid option -- '3'
+2026-12-01T14:45:58.2540374Z Try 'numfmt --help' for more information.
+2026-12-01T14:45:58.2542935Z => Saved 
+2026-12-01T14:45:58.2545610Z ********************************************************************************
+2026-12-01T14:45:58.2545761Z 
+2026-12-01T14:45:58.2557747Z ##[end-action id=disk.__run;outcome=success;conclusion=success;duration_ms=15433]
+2026-12-01T14:45:58.2594218Z ##[group]Run python pipeline/scripts/verify_submission.py check-capacity --disk-path "$RUNNER_TEMP" --output "$RUNNER_TEMP/mechanical-report.json"
+2026-12-01T14:45:58.2594873Z [36;1mpython pipeline/scripts/verify_submission.py check-capacity --disk-path "$RUNNER_TEMP" --output "$RUNNER_TEMP/mechanical-report.json"[0m
+2026-12-01T14:45:58.2601083Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:45:58.2601226Z env:
+2026-12-01T14:45:58.2601347Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:58.2601490Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:58.2601655Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:58.2601813Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:45:58.2601987Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.2602203Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T14:45:58.2602416Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.2602639Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.2602836Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.2603038Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T14:45:58.2603210Z ##[endgroup]
+2026-12-01T14:45:58.3474694Z ##[group]Run python3 pipeline/scripts/trusted_download.py \
+2026-12-01T14:45:58.3475016Z [36;1mpython3 pipeline/scripts/trusted_download.py \[0m
+2026-12-01T14:45:58.3475314Z [36;1m  --url https://github.com/leanprover/elan/releases/download/v4.2.3/elan-x86_64-unknown-linux-gnu.tar.gz \[0m
+2026-12-01T14:45:58.3475580Z [36;1m  --output "$RUNNER_TEMP/elan.tar.gz" \[0m
+2026-12-01T14:45:58.3475795Z [36;1m  --sha256 df0b2b3a439961ffcbb3985214365ffe40f49bc871df04dff268c7d8e21ca8b2[0m
+2026-12-01T14:45:58.3476005Z [36;1mmkdir "$RUNNER_TEMP/elan"[0m
+2026-12-01T14:45:58.3476172Z [36;1mtar -xzf "$RUNNER_TEMP/elan.tar.gz" -C "$RUNNER_TEMP/elan"[0m
+2026-12-01T14:45:58.3476404Z [36;1m"$RUNNER_TEMP/elan/elan-init" -y --no-modify-path --default-toolchain none[0m
+2026-12-01T14:45:58.3476612Z [36;1mecho "$HOME/.elan/bin" >> "$GITHUB_PATH"[0m
+2026-12-01T14:45:58.3482295Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:45:58.3482438Z env:
+2026-12-01T14:45:58.3482584Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:58.3482730Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:58.3482885Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:58.3483034Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:45:58.3483198Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.3483407Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T14:45:58.3483610Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.3483796Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.3483982Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.3484169Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T14:45:58.3484329Z ##[endgroup]
+2026-12-01T14:45:58.6781880Z ##[group]Run elan toolchain install "$SUBMISSION_TOOLCHAIN"
+2026-12-01T14:45:58.6782228Z [36;1melan toolchain install "$SUBMISSION_TOOLCHAIN"[0m
+2026-12-01T14:45:58.6789701Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:45:58.6789836Z env:
+2026-12-01T14:45:58.6790062Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:45:58.6790223Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:45:58.6790386Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:45:58.6790541Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:45:58.6790711Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.6790925Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T14:45:58.6791138Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.6791338Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.6791535Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:45:58.6791751Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T14:45:58.6792089Z   SUBMISSION_TOOLCHAIN: leanprover/lean4:v4.35.0-rc2
+2026-12-01T14:45:58.6792243Z ##[endgroup]
+2026-12-01T14:45:58.8500883Z info: Version 4.5.0 of elan is available! Use `elan self update` to update.
+2026-12-01T14:45:59.0456385Z info: downloading https://releases.lean-lang.org/lean4/v4.35.0-rc2/lean-4.35.0-rc2-linux.tar.zst
+2026-12-01T14:46:01.2985851Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.35.0-rc2
+2026-12-01T14:46:12.2341031Z 
+2026-12-01T14:46:12.2589853Z leanprover/lean4:v4.35.0-rc2 installed - Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+2026-12-01T14:46:12.2590182Z 
+2026-12-01T14:46:12.2625710Z ##[group]Run sudo apt-get update -qq >/dev/null
+2026-12-01T14:46:12.2626013Z [36;1msudo apt-get update -qq >/dev/null[0m
+2026-12-01T14:46:12.2626229Z [36;1msudo apt-get install -y -qq meson ninja-build libcap-dev pkg-config >/dev/null[0m
+2026-12-01T14:46:12.2626535Z [36;1mecho "PALOMAR_BWRAP=$(pipeline/scripts/install_bwrap.sh "$RUNNER_TEMP/bwrap-bin")" >> "$GITHUB_ENV"[0m
+2026-12-01T14:46:12.2633365Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:46:12.2633499Z env:
+2026-12-01T14:46:12.2633637Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:46:12.2633879Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:46:12.2634109Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:46:12.2634266Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:46:12.2634430Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:46:12.2634638Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T14:46:12.2634868Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:46:12.2635058Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:46:12.2635245Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:46:12.2635434Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T14:46:12.2635601Z ##[endgroup]
+2026-12-01T14:46:15.8476107Z debconf: delaying package configuration, since apt-utils is not installed
+2026-12-01T14:46:17.3376801Z bubblewrap 0.12.0
+2026-12-01T14:46:17.3423270Z ##[group]Run python pipeline/scripts/verify_submission.py execute \
+2026-12-01T14:46:17.3423537Z [36;1mpython pipeline/scripts/verify_submission.py execute \[0m
+2026-12-01T14:46:17.3423740Z [36;1m  --work-dir "$RUNNER_TEMP/palomar" \[0m
+2026-12-01T14:46:17.3423928Z [36;1m  --output "$RUNNER_TEMP/mechanical-report.json" \[0m
+2026-12-01T14:46:17.3424106Z [36;1m  --bwrap "$PALOMAR_BWRAP" \[0m
+2026-12-01T14:46:17.3424251Z [36;1m  --bwrap-source-tag v0.12.0 \[0m
+2026-12-01T14:46:17.3424409Z [36;1m  --execution-budget-seconds "19800" \[0m
+2026-12-01T14:46:17.3424681Z [36;1m  --workflow-url "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46670983031"[0m
+2026-12-01T14:46:17.3433039Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:46:17.3433183Z env:
+2026-12-01T14:46:17.3433298Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T14:46:17.3433456Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T14:46:17.3433617Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T14:46:17.3433801Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T14:46:17.3433970Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:46:17.3434181Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T14:46:17.3434399Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:46:17.3434591Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:46:17.3434790Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T14:46:17.3434987Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T14:46:17.3435184Z   PALOMAR_BWRAP: /home/runner/work/_temp/bwrap-bin/bwrap
+2026-12-01T14:46:17.3435346Z ##[endgroup]
+2026-12-01T15:12:15.0469777Z ##[group]Run python3 pipeline/scripts/workflow_report.py finalize --report "$RUNNER_TEMP/mechanical-report.json"
+2026-12-01T15:12:15.0471017Z [36;1mpython3 pipeline/scripts/workflow_report.py finalize --report "$RUNNER_TEMP/mechanical-report.json"[0m
+2026-12-01T15:12:15.0493869Z shell: /usr/bin/bash -e {0}
+2026-12-01T15:12:15.0494201Z env:
+2026-12-01T15:12:15.0494447Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T15:12:15.0494711Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T15:12:15.0495056Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T15:12:15.0495330Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T15:12:15.0495895Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:15.0496365Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T15:12:15.0496806Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:15.0497143Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:15.0497685Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:15.0498182Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T15:12:15.0498560Z   PALOMAR_BWRAP: /home/runner/work/_temp/bwrap-bin/bwrap
+2026-12-01T15:12:15.0499612Z   PALOMAR_INPUTS: {
+  "repository": "alexcour/couret-fourier-three",
+  "commit": "8f1db97e335abbfd4bb88e8441a7f564ef878917",
+  "request_id": "rmwfvnmc1hzw",
+  "mode": "full",
+  "options": "{\"authorization_relationship\":\"I am a responsible author or maintainer\",\"comparator_config_path\":\"comparator-fourier.json\"}"
+}
+2026-12-01T15:12:15.0504133Z   PALOMAR_STEPS: {
+  "b89e016ce41241baae2b15740ed10571": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "checkout": {
+    "outputs": {
+      "commit": "351a8fde2398f75215fc3e4ada37061d0ef4f151",
+      "ref": ""
+    },
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "withdrawal": {
+    "outputs": {},
+    "outcome": "skipped",
+    "conclusion": "skipped"
+  },
+  "python": {
+    "outputs": {
+      "python-version": "3.11.18",
+      "python-path": "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python"
+    },
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "ruby": {
+    "outputs": {
+      "ruby-prefix": "/opt/hostedtoolcache/Ruby/3.3.12/x64"
+    },
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "gems": {
+    "outputs": {},
+    "outcome": "skipped",
+    "conclusion": "skipped"
+  },
+  "dependencies": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "prepare": {
+    "outputs": {
+      "ready": "true",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2"
+    },
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "disk": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "capacity": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "elan": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "toolchain": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "bwrap": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "execute": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  }
+}
+2026-12-01T15:12:15.0508422Z   PALOMAR_WORKFLOW_URL: https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46670983031
+2026-12-01T15:12:15.0508946Z   PALOMAR_RUN_REPOSITORY: PalomarRegistry/PalomarSubmission
+2026-12-01T15:12:15.0509354Z   PALOMAR_PIPELINE_COMMIT: 351a8fde2398f75215fc3e4ada37061d0ef4f151
+2026-12-01T15:12:15.0509659Z ##[endgroup]
+2026-12-01T15:12:15.1006793Z ##[group]Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+2026-12-01T15:12:15.1007067Z with:
+2026-12-01T15:12:15.1007205Z   name: mechanical-report-rmwfvnmc1hzw
+2026-12-01T15:12:15.1007403Z   path: /home/runner/work/_temp/mechanical-report.json
+2026-12-01T15:12:15.1007600Z   if-no-files-found: error
+2026-12-01T15:12:15.1007737Z   retention-days: 90
+2026-12-01T15:12:15.1007869Z   compression-level: 6
+2026-12-01T15:12:15.1008165Z   overwrite: false
+2026-12-01T15:12:15.1008715Z   include-hidden-files: false
+2026-12-01T15:12:15.1008976Z   archive: true
+2026-12-01T15:12:15.1009138Z env:
+2026-12-01T15:12:15.1009431Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T15:12:15.1009723Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T15:12:15.1010000Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T15:12:15.1010272Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T15:12:15.1010566Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:15.1010966Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T15:12:15.1011345Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:15.1011695Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:15.1012053Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:15.1012427Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T15:12:15.1012756Z   PALOMAR_BWRAP: /home/runner/work/_temp/bwrap-bin/bwrap
+2026-12-01T15:12:15.1012961Z ##[endgroup]
+2026-12-01T15:12:15.2256879Z With the provided path, there will be 1 file uploaded
+2026-12-01T15:12:15.2260419Z Artifact name is valid!
+2026-12-01T15:12:15.2260712Z Root directory input is valid!
+2026-12-01T15:12:15.4770116Z Uploading artifact: mechanical-report-rmwfvnmc1hzw.zip
+2026-12-01T15:12:15.4808598Z Beginning upload of artifact content to blob storage
+2026-12-01T15:12:15.6784431Z Uploaded bytes 9865
+2026-12-01T15:12:15.7113682Z Finished uploading artifact content to blob storage!
+2026-12-01T15:12:15.7114303Z SHA256 digest of uploaded artifact is 0ed24d63a9471f79bd1690c92933301522cf7610848261ba112e9e6bff0b7f98
+2026-12-01T15:12:15.7114775Z Finalizing artifact upload
+2026-12-01T15:12:16.1209997Z Artifact mechanical-report-rmwfvnmc1hzw successfully finalized. Artifact ID 15503525767
+2026-12-01T15:12:16.1210465Z Artifact mechanical-report-rmwfvnmc1hzw has been successfully uploaded! Final size is 9865 bytes. Artifact ID is 15503525767
+2026-12-01T15:12:16.1214056Z Artifact download URL: https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46670983031/artifacts/15503525767
+2026-12-01T15:12:16.1383027Z ##[group]Run python3 pipeline/scripts/workflow_report.py gate --report "$RUNNER_TEMP/mechanical-report.json"
+2026-12-01T15:12:16.1383951Z [36;1mpython3 pipeline/scripts/workflow_report.py gate --report "$RUNNER_TEMP/mechanical-report.json"[0m
+2026-12-01T15:12:16.1400560Z shell: /usr/bin/bash -e {0}
+2026-12-01T15:12:16.1400823Z env:
+2026-12-01T15:12:16.1401033Z   PALOMAR_EXECUTION_PROFILE: 
+2026-12-01T15:12:16.1401282Z   PALOMAR_EXECUTION_BUDGET_SECONDS: 19800
+2026-12-01T15:12:16.1401574Z   NSC_CONTAINER_REGISTRY: nscr.io/bldmc22i0iuae
+2026-12-01T15:12:16.1401855Z   PALOMAR_JOB_STARTED_AT: 1796136331
+2026-12-01T15:12:16.1402158Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:16.1402543Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-01T15:12:16.1402920Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:16.1403363Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:16.1403800Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-01T15:12:16.1404163Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-01T15:12:16.1404521Z   PALOMAR_BWRAP: /home/runner/work/_temp/bwrap-bin/bwrap
+2026-12-01T15:12:16.1405561Z   PALOMAR_INPUTS: {
+  "repository": "alexcour/couret-fourier-three",
+  "commit": "8f1db97e335abbfd4bb88e8441a7f564ef878917",
+  "request_id": "rmwfvnmc1hzw",
+  "mode": "full",
+  "options": "{\"authorization_relationship\":\"I am a responsible author or maintainer\",\"comparator_config_path\":\"comparator-fourier.json\"}"
+}
+2026-12-01T15:12:16.1412364Z   PALOMAR_STEPS: {
+  "b89e016ce41241baae2b15740ed10571": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "checkout": {
+    "outputs": {
+      "commit": "351a8fde2398f75215fc3e4ada37061d0ef4f151",
+      "ref": ""
+    },
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "withdrawal": {
+    "outputs": {},
+    "outcome": "skipped",
+    "conclusion": "skipped"
+  },
+  "python": {
+    "outputs": {
+      "python-version": "3.11.18",
+      "python-path": "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python"
+    },
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "ruby": {
+    "outputs": {
+      "ruby-prefix": "/opt/hostedtoolcache/Ruby/3.3.12/x64"
+    },
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "gems": {
+    "outputs": {},
+    "outcome": "skipped",
+    "conclusion": "skipped"
+  },
+  "dependencies": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "prepare": {
+    "outputs": {
+      "ready": "true",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2"
+    },
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "disk": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "capacity": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "elan": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "toolchain": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "bwrap": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "execute": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "finalize": {
+    "outputs": {},
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "tombstone1": {
+    "outputs": {},
+    "outcome": "skipped",
+    "conclusion": "skipped"
+  },
+  "upload1": {
+    "outputs": {
+      "artifact-id": "15503525767",
+      "artifact-digest": "0ed24d63a9471f79bd1690c92933301522cf7610848261ba112e9e6bff0b7f98",
+      "artifact-url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46670983031/artifacts/15503525767"
+    },
+    "outcome": "success",
+    "conclusion": "success"
+  },
+  "tombstone2": {
+    "outputs": {},
+    "outcome": "skipped",
+    "conclusion": "skipped"
+  },
+  "upload2": {
+    "outputs": {},
+    "outcome": "skipped",
+    "conclusion": "skipped"
+  },
+  "tombstone3": {
+    "outputs": {},
+    "outcome": "skipped",
+    "conclusion": "skipped"
+  },
+  "upload3": {
+    "outputs": {},
+    "outcome": "skipped",
+    "conclusion": "skipped"
+  }
+}
+2026-12-01T15:12:16.1418628Z ##[endgroup]
+2026-12-01T15:12:16.1920309Z Post job cleanup.
+2026-12-01T15:12:16.2978827Z Post job cleanup.
+2026-12-01T15:12:16.3869578Z [command]/usr/bin/git version
+2026-12-01T15:12:16.3917050Z git version 2.55.0
+2026-12-01T15:12:16.3955772Z Temporarily overriding HOME='/home/runner/work/_temp/84e05365-ba71-4fba-99bc-bb0d92e5e4a2' before making global git config changes
+2026-12-01T15:12:16.3956486Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T15:12:16.3962889Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/PalomarSubmission/PalomarSubmission/pipeline
+2026-12-01T15:12:16.4005028Z Removing SSH command configuration
+2026-12-01T15:12:16.4013068Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T15:12:16.4054736Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T15:12:16.4303833Z Removing HTTP extra header
+2026-12-01T15:12:16.4310951Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T15:12:16.4341568Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T15:12:16.4576901Z Removing includeIf entries pointing to credentials config files
+2026-12-01T15:12:16.4585491Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T15:12:16.4646356Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T15:12:16.4966169Z Cleaning up orphan processes
+
