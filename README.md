@@ -58,8 +58,15 @@ asymptotic assertion is selected. Existing Palomar records are not modified.
 ## Reproduction
 
 Lean v4.35.0-rc2 and Mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55 are pinned.
-Run lake resolve-deps, lake exe cache get, lake build Challenge Solution,
-then lake comparator comparator-fourier.json. Challenge has intentional
+From the repository root, build both modules with the pinned dependencies.
+
+```sh
+lake exe cache get Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality Mathlib.Tactic Mathlib.GroupTheory.Index Mathlib.Data.Fintype.EquivFin Mathlib.Data.Fintype.Perm Mathlib.Data.Fintype.Powerset Mathlib.Data.ZMod.Basic Mathlib.Data.Complex.Basic
+lake build Challenge Solution
+lake comparator comparator-fourier.json
+```
+
+The comparator checks the declarations listed in `comparator-fourier.json`. Challenge has intentional
 proof holes; Solution and its transitive proof imports must use only
 propext, Classical.choice and Quot.sound. The complete pinned Palomar
 workflow is the predictive mechanical check, distinct from official intake,
