@@ -63,7 +63,7 @@ From the repository root, build both modules with the pinned dependencies.
 ```sh
 lake exe cache get Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality Mathlib.Tactic Mathlib.GroupTheory.Index Mathlib.Data.Fintype.EquivFin Mathlib.Data.Fintype.Perm Mathlib.Data.Fintype.Powerset Mathlib.Data.ZMod.Basic Mathlib.Data.Complex.Basic
 lake build Challenge Solution
-lake comparator comparator-fourier.json
+lake comparator --config comparator-fourier.json
 ```
 
 The comparator checks the declarations listed in `comparator-fourier.json`. Challenge has intentional
