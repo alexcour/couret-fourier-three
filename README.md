@@ -64,3 +64,7 @@ proof holes; Solution and its transitive proof imports must use only
 propext, Classical.choice and Quot.sound. The complete pinned Palomar
 workflow is the predictive mechanical check, distinct from official intake,
 editorial review and permanent registration.
+
+## Scientific project proposals
+
+[CONFIANCE’s engineering support for selected scientific projects](https://www.couretunification.fr/societe-confiance/#ingenierie-scientifique) provides a written contact route for questions, reproducible counterexamples and proposals to test software or formalisation methods.
